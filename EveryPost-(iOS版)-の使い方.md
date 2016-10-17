@@ -3,9 +3,10 @@
 ### EveryPost - iOS版
 1. AppStoreから「everysense」を検索し、ESPostを選択します。
 　［インストール］をタップします。
-![img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/19429122/e5f8c010-9488-11e6-941d-1b00ab98265c.png)
+<img src="https://cloud.githubusercontent.com/assets/21324210/19429122/e5f8c010-9488-11e6-941d-1b00ab98265c.png" width="320px">
 
 2. インストール中です。
+
 3. インストールが完了しました。
   ［開く］をタップします。
 4. 通知の送信の確認ダイアログが表示されます。
