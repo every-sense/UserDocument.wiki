@@ -1,6 +1,6 @@
-## EveryPost - iOS版 の使い方（インストールからアカウント作成、オーダー一覧表示まで）
+## EveryPost - iPhone版 の使い方（インストールからアカウント作成、オーダー一覧表示まで）
 
-### EveryPost - iOS版
+### EveryPost - iPhone版
 1. AppStoreから「everysense」を検索し、ESPostを選択します。
 　［インストール］をタップします。
 <img src="https://cloud.githubusercontent.com/assets/21324210/19429122/e5f8c010-9488-11e6-941d-1b00ab98265c.png" width="320px">
