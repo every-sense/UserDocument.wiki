@@ -4,8 +4,6 @@
 1. Playストアから「everysense」を検索し、ESPostを選択します。
 　［インストール］をタップします。
 
-　![ss20161005-155727_](https://cloud.githubusercontent.com/assets/21324210/19462821/498173d8-952a-11e6-90a5-09ed53df35e5.png)
-
 2. Androidのアクセス一覧がポップアップ表示されます。
 　 同意します。
 　 インストールを開始します。
