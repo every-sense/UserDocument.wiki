@@ -3,10 +3,11 @@
 ### EveryPost - iPhone版
 1. AppStoreから「everysense」を検索し、ESPostを選択します。
 　［インストール］をタップします。
-<img src="https://cloud.githubusercontent.com/assets/21324210/19429122/e5f8c010-9488-11e6-941d-1b00ab98265c.png" width="320px">
+　![img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/19464203/50db0936-9535-11e6-931c-ec06c3df4c1f.png)
 
 2. インストール中です。
-<img src="![img_0199_install](https://cloud.githubusercontent.com/assets/21324210/19461750/69f06b68-9522-11e6-917d-a91dd8ca9692.png)" width="320px">
+
+
 
 3. インストールが完了しました。
   ［開く］をタップします。
