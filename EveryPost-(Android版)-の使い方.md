@@ -50,7 +50,7 @@
 　![ss20161005-160156_account登録完了](https://cloud.githubusercontent.com/assets/21324210/19500991/e88a0820-95dc-11e6-8030-83b80dc875dd.png)  
 
 14. オーナー登録画面が開きます。  
-
+　![ss20161005-160216_owner](https://cloud.githubusercontent.com/assets/21324210/19501320/791edc92-95df-11e6-9aed-075c4cb70471.png)  
 
 15. 項目を入力していきます。  
 　![ss20161005-160246_owner登録2](https://cloud.githubusercontent.com/assets/21324210/19501002/fc31cd9a-95dc-11e6-8edf-f6cf97ac3d00.png)  
