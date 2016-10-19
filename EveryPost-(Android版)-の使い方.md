@@ -29,9 +29,10 @@
 　![7-ss20161005-155838_account1](https://cloud.githubusercontent.com/assets/21324210/19500967/c1c6d4e8-95dc-11e6-8639-8f5a6a9237ca.png)  
 
 8. 必須項目を入力します。  
-　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19500970/c6895992-95dc-11e6-8e09-78932092e2a1.png)  
+　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
 
 9. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
+　![9-ss20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/19500974/c9ed13bc-95dc-11e6-9ef5-1121698acbc9.png)  
 
 10. ［登録］ボタンをタップします。  
 　![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
