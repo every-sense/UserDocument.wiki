@@ -32,8 +32,8 @@
 　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
 
 9. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
-　![9-ss20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/19500974/c9ed13bc-95dc-11e6-9ef5-1121698acbc9.png)
-　![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
+![9-ss20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/19500974/c9ed13bc-95dc-11e6-9ef5-1121698acbc9.png)
+![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
 
 10. ［登録］ボタンをタップします。  
 　![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
@@ -50,7 +50,7 @@
 　![ss20161005-160156_account登録完了](https://cloud.githubusercontent.com/assets/21324210/19500991/e88a0820-95dc-11e6-8030-83b80dc875dd.png)  
 
 14. オーナー登録画面が開きます。  
-　![ss20161005-160216_owner登録](https://cloud.githubusercontent.com/assets/21324210/19500994/f2173c96-95dc-11e6-9e55-9ec13e28e669.png)  
+
 
 15. 項目を入力していきます。  
 　![ss20161005-160246_owner登録2](https://cloud.githubusercontent.com/assets/21324210/19501002/fc31cd9a-95dc-11e6-8edf-f6cf97ac3d00.png)  
