@@ -32,8 +32,8 @@
 　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
 
 9. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
-![9-ss20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/19500974/c9ed13bc-95dc-11e6-9ef5-1121698acbc9.png)
-![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
+![9-ss20161005-160030_](https://cloud.githubusercontent.com/assets/21324210/19501379/091dfaa8-95e0-11e6-9552-26547cd5c328.png)
+![10-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/19501383/0c53e1a6-95e0-11e6-81a2-1653fd772716.png)  
 
 10. ［登録］ボタンをタップします。  
 　![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
