@@ -32,7 +32,7 @@
 　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
 
 9. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
-![9-ss20161005-160030_](https://cloud.githubusercontent.com/assets/21324210/19501379/091dfaa8-95e0-11e6-9552-26547cd5c328.png)
+![9-ss20161005-160030_](https://cloud.githubusercontent.com/assets/21324210/19501379/091dfaa8-95e0-11e6-9552-26547cd5c328.png)　
 ![10-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/19501383/0c53e1a6-95e0-11e6-81a2-1653fd772716.png)  
 
 10. ［登録］ボタンをタップします。  
@@ -60,8 +60,8 @@
 　![ss20161005-160531_owner3](https://cloud.githubusercontent.com/assets/21324210/19501004/02be05fc-95dd-11e6-9531-0fbcd1cac26c.png)  
 
 17. 情報登録が完了しました。  
-![ss20161005-160540_regfinished](https://cloud.githubusercontent.com/assets/21324210/19501005/07046750-95dd-11e6-8901-8d3cabb90f9e.png)
-![ss20161005-160553_はじめに1](https://cloud.githubusercontent.com/assets/21324210/19501010/0adccdae-95dd-11e6-9fb5-53e71b2826f6.png)  
+![ss20161005-160540_regfinished小](https://cloud.githubusercontent.com/assets/21324210/19501456/d6f42646-95e0-11e6-99e3-7c065e0b1100.png)　
+![ss20161005-160553_はじめに1小](https://cloud.githubusercontent.com/assets/21324210/19501460/de3fea8e-95e0-11e6-85f5-f7b2130c4135.png)  
 
 18. アプリを再度開き、No8で入力したログイン名とパスワードでログインします。  
 　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/19500964/bd4b2234-95dc-11e6-900f-5ab0a6eb7a17.png)  
