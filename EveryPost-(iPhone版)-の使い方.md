@@ -28,10 +28,10 @@
 
 8. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
 　![img_0205_](https://cloud.githubusercontent.com/assets/21324210/19465461/6d22ee56-953f-11e6-8a72-8f350b82eeeb.png)
-　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)
+　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)  
 
 9. ［登録］ボタンをタップします。  
-　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)
+　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)  
 
 10. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます。  
 ”メールタイトル：アカウントの登録方法”  
