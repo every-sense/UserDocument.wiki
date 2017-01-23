@@ -60,8 +60,8 @@
 　![img_0215_owner登録5](https://cloud.githubusercontent.com/assets/21324210/19464797/105da8dc-953a-11e6-81fe-00806b444f5c.png)  
 
 17. 情報登録が完了しました。  
-　![img_0216_owner登録6完了](https://cloud.githubusercontent.com/assets/21324210/19464799/12f10080-953a-11e6-959a-c544a05aa999.png)
-　![img_0217_はじめに](https://cloud.githubusercontent.com/assets/21324210/19464802/155a23ce-953a-11e6-9b0e-cfba9776a188.png)  
+　![17a_img_0216_owner登録6完了](https://cloud.githubusercontent.com/assets/21324210/22195313/a9f46494-e18a-11e6-8641-64b8d1d15a01.png)
+　![17b_img_0217_はじめに](https://cloud.githubusercontent.com/assets/21324210/22195317/b007e798-e18a-11e6-83f2-d592684fee1f.png)  
 
 18. アプリを再度開き、No14で入力したログイン名とパスワードでログインします。  
 　![img_0202_アプリ起動後](https://cloud.githubusercontent.com/assets/21324210/19464239/8ea3d57c-9535-11e6-9b47-b9ff85b7ccbb.png)  
