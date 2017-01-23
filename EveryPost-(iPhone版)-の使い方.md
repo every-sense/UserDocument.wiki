@@ -27,8 +27,8 @@
 　![img_0204_](https://cloud.githubusercontent.com/assets/21324210/19465458/68efc804-953f-11e6-85f7-7eb356b7ad11.png)
 
 8. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
-　![img_0205_](https://cloud.githubusercontent.com/assets/21324210/19465461/6d22ee56-953f-11e6-8a72-8f350b82eeeb.png)
-　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)  
+　![8a_IMG_0205_規約](https://cloud.githubusercontent.com/assets/21324210/22195499/ae9a1a6a-e18b-11e6-91b8-2443ba3b1c64.png)
+　![8b-9_IMG_0205-2(0233)_規約チェック後](https://cloud.githubusercontent.com/assets/21324210/22195500/b2071d88-e18b-11e6-9044-f01f0c23c63c.png)  
 
 9. ［登録］ボタンをタップします。  
 　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)  
@@ -52,8 +52,8 @@
 　![img_0212_owner登録2](https://cloud.githubusercontent.com/assets/21324210/19464760/e175deea-9539-11e6-8dd1-1e19aa5662a6.png)  
 
 15. 項目を入力していきます。  
-　![img_0213_owner登録3](https://cloud.githubusercontent.com/assets/21324210/19464765/e434a77e-9539-11e6-9527-daed05c674ec.png)
-　![img_0214_owner登録4](https://cloud.githubusercontent.com/assets/21324210/19464794/0d25e62a-953a-11e6-97bf-e7e7923861c2.png)  
+　![15a_img_0213_owner登録3](https://cloud.githubusercontent.com/assets/21324210/22195521/bfbf2966-e18b-11e6-92d2-5bde469ea3f1.png)
+　![15b_img_0214_owner登録4](https://cloud.githubusercontent.com/assets/21324210/22195526/c4032c3e-e18b-11e6-9c1a-66c6270041e9.png)  
 
 16. ※指定されたキーワード入力があれば、入力します。  
 ［登録する］をタップします。  
