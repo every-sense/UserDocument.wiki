@@ -235,6 +235,6 @@ http://firmware.every-sense.com/everystamp/
 EverySenseサーバのファームオーナーで、デバイス追加したEveryStampを確認すると設定が未完了になっています。  
 デバイス名をクリックして、デバイス詳細画面からEveryStampに取り付けられているセンサーのON/OFF(有効/無効)、設置場所種別を設定してください。  
 (取り付けられている全てのセンサーで設定する必要があります)  
-![19_p19everysense _a](https://cloud.githubusercontent.com/assets/21324210/22918568/348b074e-f2ce-11e6-8109-0559c94ce7e7.jpg)  
+![19_p19everysense _a](https://cloud.githubusercontent.com/assets/21324210/22921010/42daf9dc-f2db-11e6-8513-af1ff9cae1df.jpg)  
 ![19_p19everysense _b](https://cloud.githubusercontent.com/assets/21324210/22918573/39487014-f2ce-11e6-91fc-f7baaeacc95f.jpg)  
  <br> 
