@@ -106,7 +106,7 @@ http://firmware.every-sense.com/everystamp/
 
 ### **5. EveryStamp基本設定**  
 計測間隔とデータ送信間隔が設定できます。  
-![10_p10everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22918496/f37bd4fe-f2cd-11e6-97e8-1a4ffbe88926.jpg)  
+![10_p10everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22920023/4b0a8a82-f2d6-11e6-8e85-a150bfcb3c67.jpg)  
  <br> 
 SSID(EveryStampのSSID)、APパスフレーズ  
 (EveryStampに接続するためのパスワード)を変更して更新をタップしてください。  
@@ -154,7 +154,7 @@ EveryStampが設定モードの時にWebブラウザ経由で設定または表�
  <br> 
 ### **1. メニューの表示**  
 右上のメニューボタンをタップするとメニュー選択リストが表示されます。  
-![13_p13](https://cloud.githubusercontent.com/assets/21324210/22918527/136ebef2-f2ce-11e6-8f47-6f5949da0951.jpg)  
+![13_p13](https://cloud.githubusercontent.com/assets/21324210/22920031/5576e20e-f2d6-11e6-872b-e268f6596724.jpg)  
  <br> 
 
 |項目　　| 内容 |  
