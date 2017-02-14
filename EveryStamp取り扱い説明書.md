@@ -177,7 +177,7 @@ EveryStampに取り付けられているセンサーの値を確認すること�
 (GPSの値は表示できません)  
  <br> 
 (注)設定モード時はCPUが連続動作していますので温度、湿度などの値が実際の値から外れることがあります。  
-![15_p15 _a](https://cloud.githubusercontent.com/assets/21324210/22918539/1e38f104-f2ce-11e6-9e7f-2a16942a0df6.jpg)  
+![15_p15 _a](https://cloud.githubusercontent.com/assets/21324210/22920955/f9c638ba-f2da-11e6-9a0a-ba400d01ad7e.jpg)  
 
 ![15_p15 _b](https://cloud.githubusercontent.com/assets/21324210/22918543/224d65cc-f2ce-11e6-8b9f-716681bc5c39.jpg)
  <br> 
