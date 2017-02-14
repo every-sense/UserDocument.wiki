@@ -58,7 +58,6 @@ EverySenseサーバにユーザー登録されていない場合は、次のURL�
  <br> 
 EverySenseサーバのURL　https://service.every-sense.com/  
 ![05_p05](https://cloud.githubusercontent.com/assets/21324210/22918459/cdada1da-f2cd-11e6-8bc2-ae3efe044f14.jpg)  
- <br> 
 ユーザー登録方法の詳細は[こちら](https://github.com/every-sense/UserDocument/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%96%B0%E8%A6%8F%E7%99%BB%E9%8C%B2%E3%82%AC%E3%82%A4%E3%83%89)をご参照ください。  
  <br> 
 
