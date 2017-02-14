@@ -8,7 +8,7 @@ __________
 
 ## 各部の名称（Full Packの例）  
 ![02_p02 _a](https://cloud.githubusercontent.com/assets/21324210/22918433/b69089fe-f2cd-11e6-9db5-3312aaa01845.jpg)  
-![02_p02 _b](https://cloud.githubusercontent.com/assets/21324210/22918445/be9262c6-f2cd-11e6-8896-9b2e4d74e956.jpg)  
+![02_p02 _b](https://cloud.githubusercontent.com/assets/21324210/22920190/17673b5c-f2d7-11e6-8ebc-9bddb62d6438.jpg)  
  <br> 
 本体のmicroUSBコネクタにUSB ACアダプタ(※1)から付属のUSB電源ケーブルを使って電源を接続します。  
 電源スイッチは右側(I)でオン、左側(O)でオフになります。  
@@ -70,8 +70,7 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
 （初期SSIDは製品のシリアルナンバーとは異なります）  
  <br> 
 (※1)設定モードの時のみAPとして無線LAN接続できます。  
-![06_p06everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22918462/d4d9405e-f2cd-11e6-997f-a009ec30f923.jpg)  
-![06_p06everystamp _b](https://cloud.githubusercontent.com/assets/21324210/22918467/d99a3b02-f2cd-11e6-8620-0ec0f1389ce1.jpg)  
+![06_p06everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22920198/1cedaac0-f2d7-11e6-8202-7951a73cb92d.jpg)  
  <br> 
 
 
