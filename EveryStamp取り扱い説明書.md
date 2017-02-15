@@ -6,7 +6,7 @@ EveryStampは、米国シリコンバレーで数々の受賞歴を誇るイン�
 __________
 # EveryStampの設定  
 
-## 各部の名称（Full Packの例）  
+## 1-1.各部の名称（Full Packの例）  
 ![02_p02 _a](https://cloud.githubusercontent.com/assets/21324210/22918433/b69089fe-f2cd-11e6-9db5-3312aaa01845.jpg)  
 ![02_p02 _b](https://cloud.githubusercontent.com/assets/21324210/22920190/17673b5c-f2d7-11e6-8ebc-9bddb62d6438.jpg)  
  <br> 
@@ -20,7 +20,7 @@ __________
  <br> 
 
 
-## 状態遷移図  
+## 1-2.状態遷移図  
 1. 初期状態(工場出荷状態)  
     設定が全て初期値になっています。電源を投入するとLED1が点灯して設定モードに移行します。  
  <br> 
@@ -40,7 +40,7 @@ __________
  <br> 
 
 
-## 動作モードでの測定とデータ送信タイミング  
+## 1-3.動作モードでの測定とデータ送信タイミング  
 動作モードでは5分ごとにセンサーのデータを収集して、15分ごとにまとめてサーバにデータを送信します(※1)。  
 測定中、データ送信中以外はLED1が消灯(CPUが省電力モード)します。  
  <br> 
@@ -52,7 +52,7 @@ EverySenseサーバやEveryStamp Monitor(※2)で表示されるデータはデ�
  <br> 
  <br> 
 
-## 事前準備  
+## 2. 事前準備  
 EverySensesシステムやEveryStamp Monitorを利用するため、ログイン名とパスワードが必要になります。  
 EverySenseサーバにユーザー登録されていない場合は、次のURLでユーザー登録をしてログイン名とパスワードを取得してください。  
  <br> 
@@ -62,8 +62,8 @@ EverySenseサーバのURL　https://service.every-sense.com/
  <br> 
 
 
-## EveryStamp設定  
-### **1. EveryStampにスマートフォン または PCを接続**  
+## 3. EveryStamp設定  
+### **3-1. EveryStampにスマートフォン または PCを接続**  
 EveryStampの電源を投入するとAP(アクセスポイント)としてスマートフォンやPCから無線LANで接続することができます(※1)。  
 EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，初期パスワード:everystampを入力してください。  
 （初期SSIDは製品のシリアルナンバーとは異なります）  
@@ -73,7 +73,7 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
  <br> 
 
 
-### **2. EveryStamp設定画面の表示**  
+### **3-2. EveryStamp設定画面の表示**  
 接続したSmartPhoneまたはPCのWebブラウザで http://everystamp.local または http://192.168.10.1 を指定するとEveryStampの設定画面が表示されます。  
 右上のメニューボタンをタップ(クリック)すると設定メニューが表示されます。  
 ![07_p07everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22918469/deeeff16-f2cd-11e6-8915-193e5de56572.jpg)  
@@ -81,7 +81,7 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
  <br> 
 
 
-### **3. 無線LAN接続設定**  
+### **3-3. 無線LAN接続設定**  
 無線LAN設定でEveryStampを接続する無線LAN AP(お客様のネットワーク)の情報を設定します。  
 ![08_p08 lan](https://cloud.githubusercontent.com/assets/21324210/22918480/e9b61984-f2cd-11e6-8f43-d640fe5e211b.jpg)  
  <br> 
@@ -90,7 +90,7 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
  <br> 
 
 
-### **4. 状態でファームウエアバージョンとネット接続の確認**  
+### **3-4. 状態でファームウエアバージョンとネット接続の確認**  
 ESSIDの横に「✔」が表示されていることを確認してください。  
 NTPサーバーに接続されていれば、時刻が正しく校正されます。  
 状態表示画面をスクロールすると、最下行にファームウェアのバージョンを確認してください。  
@@ -102,7 +102,7 @@ http://firmware.every-sense.com/everystamp/
  <br> 
 
 
-### **5. EveryStamp基本設定**  
+### **3-5. EveryStamp基本設定**  
 計測間隔とデータ送信間隔が設定できます。  
 ![10_p10everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22920023/4b0a8a82-f2d6-11e6-8e85-a150bfcb3c67.jpg)  
  <br> 
@@ -112,7 +112,7 @@ SSID(EveryStampのSSID)、APパスフレーズ
  <br> 
 
 
-### **5. EveryStamp基本設定（続き）**  
+### **3-6. EveryStamp基本設定（続き）**  
 EverySenseサーバにデバイス登録するための設定です。  
 ![11_p11everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22918511/04aaa782-f2ce-11e6-9c4c-40d4aae19b37.jpg)  
  <br> 
@@ -126,7 +126,7 @@ EverySenseサーバにデバイス登録するための設定です。
  <br> 
 
 
-### **6. 再起動（動作モードに移行）**  
+### **3-7. 再起動（動作モードに移行）**  
 動作モード中は、APモードとして接続できなくなります。  
 ![12_p12](https://cloud.githubusercontent.com/assets/21324210/22918518/0ccfc384-f2ce-11e6-9e90-b8a7f585f1f1.jpg)  
  <br> 
@@ -147,10 +147,10 @@ LED1がいったん消灯してから、しばらく点灯して消灯します�
  <br> 
 
 
-## 参考資料  
+## 4. 参考資料  
 EveryStampが設定モードの時にWebブラウザ経由で設定または表示できる内容です。  
  <br> 
-### **1. メニューの表示**  
+### **4-1. メニューの表示**  
 右上のメニューボタンをタップするとメニュー選択リストが表示されます。  
 ![13_p13](https://cloud.githubusercontent.com/assets/21324210/22920031/5576e20e-f2d6-11e6-872b-e268f6596724.jpg)  
  <br> 
@@ -166,13 +166,13 @@ EveryStampが設定モードの時にWebブラウザ経由で設定または表�
 |ファームアップデート|オンラインでファームウエアのアップデートを行います。 |
 
 
-### **2. 状態**  
+### **4-2. 状態**  
 EveryStampが無線LAN APに接続されているか、現在インストールされているファームウエアのバージョンなどを確認することができます。  
 ![14_p14](https://cloud.githubusercontent.com/assets/21324210/22918533/176aa69c-f2ce-11e6-9ce8-e4445518b119.jpg)
  <br> 
 
 
-### **3. センサーの状態**  
+### **4-3. センサーの状態**  
 EveryStampに取り付けられているセンサーの値を確認することができます。  
 (GPSの値は表示できません)  
  <br> 
@@ -183,7 +183,7 @@ EveryStampに取り付けられているセンサーの値を確認すること�
  <br> 
 
 
-### **4. ネットワーク設定**  
+### **4-4. ネットワーク設定**  
 通常は変更する必要はありません。  
 ![16_p16 _a](https://cloud.githubusercontent.com/assets/21324210/22918549/26ae6c9c-f2ce-11e6-944b-4e03a857b668.jpg)  
  <br> 
@@ -192,7 +192,7 @@ EveryStampに取り付けられているセンサーの値を確認すること�
  <br> 
 
 
-### **5. ファームアップデート**  
+### **4-5. ファームアップデート**  
 ファームアップデートを選択するとネットワーク経由で最新のファームウエアにアップデートできます。  
 ![17_p17](https://cloud.githubusercontent.com/assets/21324210/22918560/2faa2390-f2ce-11e6-9f2c-aabd8e5a7bb0.jpg)  
  <br> 
@@ -214,7 +214,7 @@ http://firmware.every-sense.com/everystamp/
  <br> 
 
 
-### **6. 工場出荷状態**  
+### **4-6. 工場出荷状態**  
 次のいずれかの方法で工場出荷状態に戻すことができます。  
 (設定モード、動作モードどちらの状態でも実行できます)  
  <br> 
@@ -231,7 +231,7 @@ http://firmware.every-sense.com/everystamp/
  <br> 
 
 
-## EverySenseサーバ側で必要なデバイスの設定  
+## 5. EverySenseサーバ側で必要なデバイスの設定  
 EverySenseサーバのファームオーナーで、デバイス追加したEveryStampを確認すると設定が未完了になっています。  
 デバイス名をクリックして、デバイス詳細画面からEveryStampに取り付けられているセンサーのON/OFF(有効/無効)、設置場所種別を設定してください。  
 (取り付けられている全てのセンサーで設定する必要があります)  
