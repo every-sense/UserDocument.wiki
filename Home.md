@@ -6,7 +6,7 @@
 
 # [デバイスベンダー(接続機器提供者)向けガイド](https://github.com/every-sense/UserDocument/wiki/%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%83%99%E3%83%B3%E3%83%80%E3%83%BC(%E6%8E%A5%E7%B6%9A%E6%A9%9F%E5%99%A8%E6%8F%90%E4%BE%9B%E8%80%85)%E5%90%91%E3%81%91%E3%82%AC%E3%82%A4%E3%83%89)
 
-# EveryStamp取り扱い説明書
+# [EveryStamp取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryStamp%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)
 
 # [EveryPost(ESpost)iPhone版取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost-(iPhone%E7%89%88)-%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
