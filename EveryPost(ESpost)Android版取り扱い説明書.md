@@ -2,32 +2,32 @@
 
 ### **1. Playストアから「everysense」を検索し、「ESPost」を選択します**  
 　［インストール］をタップします。  
-　![1-ss20161005-155727_install](https://cloud.githubusercontent.com/assets/21324210/19500949/9f3c78d8-95dc-11e6-9edf-754f586b5f3a.png)  
+　![1-ss20161005-155727_install](https://cloud.githubusercontent.com/assets/21324210/23053050/b2dfeee6-f519-11e6-90a1-1584fa162363.png)  
  <br> 
 
 ### **2. Androidのアクセス一覧がポップアップ表示されます**  
-　同意します。  
+　表示内容を確認し、同意します。  
 　インストールを開始します。  
-　![2-ss20161005-155743_access](https://cloud.githubusercontent.com/assets/21324210/19500953/a401208a-95dc-11e6-8bfb-bdc9964b8b66.png)  
+　![2-ss20161005-155743_access](https://cloud.githubusercontent.com/assets/21324210/23053052/b5f4d916-f519-11e6-84a1-6dd02965ae59.png)  
  <br> 
 
 ### **3. インストール中です**  
-　![3-ss20161005-155751_installing](https://cloud.githubusercontent.com/assets/21324210/19500954/aa7442bc-95dc-11e6-9930-58812d1f2b1c.png)  
+　![3-ss20161005-155751_installing](https://cloud.githubusercontent.com/assets/21324210/23053057/b9de3c16-f519-11e6-9783-0f0e2d9c95e9.png)  
  <br> 
 
 ### **4. インストールが完了しました**  
 　［開く］をタップします。  
-　![4-ss20161005-155802_installed](https://cloud.githubusercontent.com/assets/21324210/19500957/b066f37c-95dc-11e6-9cf3-6f28fe865d04.png)  
+　![4-ss20161005-155802_installed](https://cloud.githubusercontent.com/assets/21324210/23053061/bce399e2-f519-11e6-84bc-26cff48deea5.png)  
  <br> 
 
-### **5. アプリの利用同意書が表示されます**  
-　 同意します。  
-　![5-ss20161005-155816_ 1](https://cloud.githubusercontent.com/assets/21324210/19500961/b72577c4-95dc-11e6-91e7-59d8dfb5d211.png)  
+### **5. アプリの利用許諾書が表示されます**  
+　 内容をよく読み、よければ同意します。  
+　![5-ss20161005-155816_ 1](https://cloud.githubusercontent.com/assets/21324210/23053063/c256ca20-f519-11e6-8b47-6966ad1b6bef.png)  
  <br> 
 
 ### **6. アプリが起動します**  
-アカンウト新規作成は［サインアップ］をタップします。  
-　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/19500964/bd4b2234-95dc-11e6-900f-5ab0a6eb7a17.png)  
+　アカンウト新規作成は［サインアップ］をタップします。  
+　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/23053067/c6733454-f519-11e6-9f59-a5bfc0689a77.png)  
  <br> 
 
 ### **7. アカウント登録画面が開きます**  
@@ -38,13 +38,13 @@
 　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
  <br> 
 
-### **9. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします**  
+### **9. 「EverySense Server サービス利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします**  
 ![9a-SS20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/22196262/afa8286c-e18f-11e6-994e-d7f3ec2f887e.png)　
-![9b-SS20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/22196264/b37602e8-e18f-11e6-8464-4db058fae8fb.png)  
+![9b-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/23053075/d4933dcc-f519-11e6-8f56-7d1ec519747b.png)  
  <br> 
 
 ### **10. ［登録］ボタンをタップします**  
-　![ss20161005-160035_規約同意](https://cloud.githubusercontent.com/assets/21324210/19500976/cd695320-95dc-11e6-846f-fa9b117cd913.png)  
+　![10-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/23053077/d7233aba-f519-11e6-8f2d-ed9b9f03090b.png)  
  <br> 
 
 ### **11. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます**  
@@ -53,7 +53,7 @@
  <br> 
 
 ### **12. 届いたメール内の「登録」Linkをタップします**  
-　![ss20161005-160111_inmail](https://cloud.githubusercontent.com/assets/21324210/19500990/e37d3ffa-95dc-11e6-9cd1-58f2d34b7973.png)  
+　![12-ss20161005-160111_inmail](https://cloud.githubusercontent.com/assets/21324210/23053101/09e3f3f4-f51a-11e6-811f-cae8c941a222.png)  
  <br> 
 
 ### **13. アカウントの登録が完了しました**  
