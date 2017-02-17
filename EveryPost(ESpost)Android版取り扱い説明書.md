@@ -99,7 +99,7 @@
  <br> 
 　選択したオーダーの詳細が開きます。  
 　右上の［OFF］のボタンをタップして［ON］にすると、オーダーが「承認」になります。  
-　![20-ss20170217-154046_](https://cloud.githubusercontent.com/assets/21324210/23055801/28bac67a-f52b-11e6-9bea-66cf5b8f6e20.png)　
+　![20-ss20170217-154046_](https://cloud.githubusercontent.com/assets/21324210/23055801/28bac67a-f52b-11e6-9bea-66cf5b8f6e20.png)
 　![20-ss20170217-154054_](https://cloud.githubusercontent.com/assets/21324210/23055804/2b964a18-f52b-11e6-9e5d-2139e076f17a.png)  
  <br> 
 　オーダー一覧に戻ると、「承認」に変わっています。  
