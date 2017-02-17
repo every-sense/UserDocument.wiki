@@ -48,7 +48,7 @@
 
 ### **11. 届いたメール内の「登録」Linkをタップします**  
 ”メールタイトル：アカウントの登録方法”  
-　![img_0208_Mail_link](https://cloud.githubusercontent.com/assets/21324210/19464748/d9261840-9539-11e6-89f1-5b3214bdd407.png)  
+　![11_img_0208_ link](https://cloud.githubusercontent.com/assets/21324210/23049793/d31e8860-f501-11e6-8820-9b9e4a0faf80.png)  
  <br> 
 
 ### **12. アカウントの登録が完了しました**  
