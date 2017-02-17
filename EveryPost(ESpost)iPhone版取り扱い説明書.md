@@ -80,7 +80,11 @@
  <br> 
 
 ### **18. アプリを再度開き、No7で入力したログイン名とパスワードでログインします**  
-　![img_0202_アプリ起動後](https://cloud.githubusercontent.com/assets/21324210/19464239/8ea3d57c-9535-11e6-9b47-b9ff85b7ccbb.png)  
+アプリを再度開き［ログイン］をタップします。  
+　![18_img_0202_](https://cloud.githubusercontent.com/assets/21324210/23050488/f74f84ba-f505-11e6-98ec-19a6779402fa.png)  
+ <br> 
+No.7で入力したログイン名とパスワードでログインします。  
+　![18-b_img_0152](https://cloud.githubusercontent.com/assets/21324210/23050492/fd3e5054-f505-11e6-89eb-e3e222669175.PNG)  
  <br> 
 
 ### **19. オーダー一覧が開きました**  
