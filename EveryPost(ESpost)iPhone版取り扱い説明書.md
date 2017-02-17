@@ -79,7 +79,7 @@
 　![17b_img_0217_はじめに](https://cloud.githubusercontent.com/assets/21324210/22195317/b007e798-e18a-11e6-83f2-d592684fee1f.png)  
  <br> 
 
-### **18. アプリを再度開き、No14で入力したログイン名とパスワードでログインします**  
+### **18. アプリを再度開き、No7で入力したログイン名とパスワードでログインします**  
 　![img_0202_アプリ起動後](https://cloud.githubusercontent.com/assets/21324210/19464239/8ea3d57c-9535-11e6-9b47-b9ff85b7ccbb.png)  
  <br> 
 
