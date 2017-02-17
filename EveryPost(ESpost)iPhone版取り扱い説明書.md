@@ -2,7 +2,7 @@
 
 ### **1. AppStoreから「everysense」を検索し、「ESPost」を選択します**  
 ［インストール］をタップします。  
-　![img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/19465428/42a150dc-953f-11e6-9479-716822d6ed21.png)  
+　![1_img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/23049617/a3223eaa-f500-11e6-807c-285289af766d.png)  
  <br> 
 
 ### **2. インストール中です**  
@@ -11,7 +11,7 @@
 
 ### **3. インストールが完了しました**  
  ［開く］をタップします。  
-　![img_0200_inatall _](https://cloud.githubusercontent.com/assets/21324210/19465434/48e0a06a-953f-11e6-905d-f3068a5508b6.png)  
+　![3_img_0200_inatall _](https://cloud.githubusercontent.com/assets/21324210/23049621/a65bfaac-f500-11e6-945b-9537bce629e4.png)  
  <br> 
 
 ### **4. 通知の送信の確認ダイアログが表示されます**  
@@ -34,11 +34,11 @@
 
 ### **8. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします**  
 　![8a_IMG_0205_規約](https://cloud.githubusercontent.com/assets/21324210/22195499/ae9a1a6a-e18b-11e6-91b8-2443ba3b1c64.png)
-　![8b-9_IMG_0205-2(0233)_規約チェック後](https://cloud.githubusercontent.com/assets/21324210/22195500/b2071d88-e18b-11e6-9044-f01f0c23c63c.png)  
+　![8b_img_0205-2 0233 _](https://cloud.githubusercontent.com/assets/21324210/23049625/ad3901e4-f500-11e6-8449-c99491c5b691.png)  
  <br> 
 
 ### **9. ［登録］ボタンをタップします**  
-　![img_0205-2_0233_](https://cloud.githubusercontent.com/assets/21324210/19464260/be8a0f2c-9535-11e6-87fb-d36284ab4745.png)  
+　![9_img_0233_](https://cloud.githubusercontent.com/assets/21324210/23049629/b0540e1e-f500-11e6-80c9-09e4e0b6414e.png)  
  <br> 
 
 ### **10. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます**  
@@ -53,7 +53,7 @@
 
 ### **12. アカウントの登録が完了しました**  
 次に［情報登録］をタップします。  
-　![img_0209_LinkClick](https://cloud.githubusercontent.com/assets/21324210/19464752/dbe7c6c8-9539-11e6-83ce-5aadfca33646.png)  
+　![12_img_0209_link click](https://cloud.githubusercontent.com/assets/21324210/23049633/b5a6b556-f500-11e6-9eb4-7c1b635e1a5e.png)  
  <br> 
 
 ### **13. オーナー登録画面が開きます**  
