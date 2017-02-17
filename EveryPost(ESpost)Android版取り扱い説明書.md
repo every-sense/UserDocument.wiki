@@ -58,7 +58,7 @@
 
 ### **13. アカウントの登録が完了しました**  
 次に［情報登録］をタップします。  
-　![ss20161005-160156_account登録完了](https://cloud.githubusercontent.com/assets/21324210/19500991/e88a0820-95dc-11e6-8030-83b80dc875dd.png)  
+　![13-ss20161005-160156_account](https://cloud.githubusercontent.com/assets/21324210/23054672/b33370ce-f524-11e6-96bd-1d1cd767aca4.png)  
  <br> 
 
 ### **14. オーナー登録画面が開きます**  
@@ -71,7 +71,7 @@
 
 ### **16. ※指定されたキーワード入力があれば、入力します**  
  ［登録する］をタップします。  
-　![ss20161005-160531_owner3](https://cloud.githubusercontent.com/assets/21324210/19501004/02be05fc-95dd-11e6-9531-0fbcd1cac26c.png)  
+　![16-ss20161005-160531_owner3](https://cloud.githubusercontent.com/assets/21324210/23054704/d81daea4-f524-11e6-8422-7aec140c1428.png)  
  <br> 
 
 ### **17. 情報登録が完了しました**  
@@ -80,7 +80,13 @@
  <br> 
 
 ### **18. アプリを再度開き、No8で入力したログイン名とパスワードでログインします**  
+　アプリを開き［ログイン］をタップします。  
 　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/19500964/bd4b2234-95dc-11e6-900f-5ab0a6eb7a17.png)  
+ <br> 
+　ログイン画面が開きます。  
+　No8で入力したユーザー名とパスワードを入力し、［ログイン］をタップします。  
+　![18-ss20170217-141945](https://cloud.githubusercontent.com/assets/21324210/23054623/753c75ae-f524-11e6-890c-9408be3a8a13.png)　
+　![18-ss20170217-142015_](https://cloud.githubusercontent.com/assets/21324210/23054624/78cf815c-f524-11e6-84b4-8b21158c0741.png)  
  <br> 
 
 ### **19. オーダー一覧が開きました**  
