@@ -1,7 +1,10 @@
 # EveryStampとは  
 EveryStampは、米国シリコンバレーで数々の受賞歴を誇るインダストリアルデザインオフィスで設計された汎用環境センサーデバイスです。温度、湿度、気圧のみならず加速度、照度、紫外線、GPS など様々なセンサーを自由に組み合すことができるデバイスです。  
  <br> 
-![01_stamp1_70](https://cloud.githubusercontent.com/assets/21324210/22918429/b2bcd238-f2cd-11e6-91a2-02c9afdeddf3.jpg)  
+![01_stamp1_70](https://cloud.githubusercontent.com/assets/21324210/22918429/b2bcd238-f2cd-11e6-91a2-02c9afdeddf3.jpg)　
+![00_stamp3_75](https://cloud.githubusercontent.com/assets/21324210/23239059/5a779e6e-f9a8-11e6-8986-8feb278071ec.jpg)  
+最大９種類のセンサー搭載。  
+EveryStampはコンパクトな手のひらサイズで軽量に作られていますが、最大９種類の環境センサーを搭載することができます。  
  <br> 
 __________
 # EveryStampの設定  
