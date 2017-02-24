@@ -12,4 +12,4 @@
 
 # [EveryPost(ESpost)Android版取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)
 
-# [用語集](https://github.com/every-sense/UserDocument/wiki/%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%EF%BC%8F%E8%AA%B2%E9%87%91%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)  
+# [用語集](https://github.com/every-sense/UserDocument/wiki/%E7%94%A8%E8%AA%9E%E9%9B%86Main)  
