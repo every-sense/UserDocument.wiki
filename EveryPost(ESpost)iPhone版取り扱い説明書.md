@@ -4,6 +4,11 @@
 ［インストール］をタップします。  
 　![1_img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/23049617/a3223eaa-f500-11e6-807c-285289af766d.png)  
  <br> 
+※一度でもインストールしたことがあるときは、雲のマークで表示されます  
+![1_img_0198_install3](https://cloud.githubusercontent.com/assets/21324210/23691552/87e4eef6-040c-11e7-938f-58b47ca6e53b.png)  
+　初めてインストールする場合は、［入手］と表示されます  
+![1_img_0336_install2](https://cloud.githubusercontent.com/assets/21324210/23691554/8c2f6edc-040c-11e7-8890-e5e7915ae334.png)  
+ <br> 
 
 ### **2. インストール中です**  
 　![img_0199_install](https://cloud.githubusercontent.com/assets/21324210/19465432/460111b8-953f-11e6-99a1-288d92b778fb.png)  
