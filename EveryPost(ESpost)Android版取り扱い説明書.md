@@ -1,6 +1,21 @@
-# EveryPost(ESPost)の使い方 - Android版（インストールからアカウント作成、オーダー一覧表示まで）
+［目次］
+* [アプリをインストール](#sec1)
+* [アプリを開く（インストール完了後）](#sec4)
+* [アプリの起動](#sec6)
+* [アカウントの新規登録](#sec7)
+* [アカウント登録のメール受信](#sec11)
+* [オーナー登録画面](#sec14)
+* [アプリにログイン](#sec18)
+* [オーダー一覧](#sec19)
 
-### **1. Playストアから「everysense」を検索し、「ESPost」を選択します**  
+________
+
+# EveryPost(ESPost)の使い方 - Android版
+ <br> 
+
+## インストールからアカウント作成、オーダー一覧表示まで）
+
+### <a name="sec1">**1. Playストアから「everysense」を検索し、「ESPost」を選択します**  
 　［インストール］をタップします。  
 　![1-ss20161005-155727_install](https://cloud.githubusercontent.com/assets/21324210/23053050/b2dfeee6-f519-11e6-90a1-1584fa162363.png)  
  <br> 
@@ -15,7 +30,7 @@
 　![3-ss20161005-155751_installing](https://cloud.githubusercontent.com/assets/21324210/23053057/b9de3c16-f519-11e6-9783-0f0e2d9c95e9.png)  
  <br> 
 
-### **4. インストールが完了しました**  
+### <a name="sec4">**4. インストールが完了しました**  
 　［開く］をタップします。  
 　![4-ss20161005-155802_installed](https://cloud.githubusercontent.com/assets/21324210/23053061/bce399e2-f519-11e6-84bc-26cff48deea5.png)  
  <br> 
@@ -25,16 +40,16 @@
 　![5-ss20161005-155816_ 1](https://cloud.githubusercontent.com/assets/21324210/23053063/c256ca20-f519-11e6-8b47-6966ad1b6bef.png)  
  <br> 
 
-### **6. アプリが起動します**  
+### <a name="sec6">**6. アプリが起動します**  
 　アカンウト新規作成は［サインアップ］をタップします。  
 　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/23053067/c6733454-f519-11e6-9f59-a5bfc0689a77.png)  
  <br> 
 
-### **7. アカウント登録画面が開きます**  
+### <a name="sec7">**7. アカウント登録画面が開きます**  
 　![7-ss20161005-155838_account1](https://cloud.githubusercontent.com/assets/21324210/19500967/c1c6d4e8-95dc-11e6-8639-8f5a6a9237ca.png)  
  <br> 
 
-### **8. 必須項目を入力します**  
+### <a name="sec8">**8. 必須項目を入力します**  
 　![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
  <br> 
 
@@ -47,7 +62,7 @@
 　![10-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/23053077/d7233aba-f519-11e6-8f2d-ed9b9f03090b.png)  
  <br> 
 
-### **11. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます**  
+### <a name="sec11">**11. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます**  
 ”メールタイトル：アカウントの登録方法”  
 　![ss20161005-160046_mailsent](https://cloud.githubusercontent.com/assets/21324210/19500987/def4ec62-95dc-11e6-9046-d447553f476f.png)  
  <br> 
@@ -61,7 +76,7 @@
 　![13-ss20161005-160156_account](https://cloud.githubusercontent.com/assets/21324210/23054672/b33370ce-f524-11e6-96bd-1d1cd767aca4.png)  
  <br> 
 
-### **14. オーナー登録画面が開きます**  
+### <a name="sec14">**14. オーナー登録画面が開きます**  
 　![ss20161005-160216_owner](https://cloud.githubusercontent.com/assets/21324210/19501320/791edc92-95df-11e6-9aed-075c4cb70471.png)  
  <br> 
 
@@ -79,17 +94,18 @@
 ![ss20161005-160553_はじめに1小](https://cloud.githubusercontent.com/assets/21324210/19501460/de3fea8e-95e0-11e6-85f5-f7b2130c4135.png)  
  <br> 
 
-### **18. アプリを再度開き、No8で入力したログイン名とパスワードでログインします**  
+### <a name="sec18">**18. アプリを再度開き、[No.8](#sec8)で入力したログイン名とパスワードでログインします**  
 　アプリを開き［ログイン］をタップします。  
 　![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/19500964/bd4b2234-95dc-11e6-900f-5ab0a6eb7a17.png)  
  <br> 
+
 　ログイン画面が開きます。  
-　No8で入力したユーザー名とパスワードを入力し、［ログイン］をタップします。  
+　[No.8](#sec8)で入力したユーザー名とパスワードを入力し、［ログイン］をタップします。  
 　![18-ss20170217-141945](https://cloud.githubusercontent.com/assets/21324210/23054623/753c75ae-f524-11e6-890c-9408be3a8a13.png)　
 　![18-ss20170217-142015_](https://cloud.githubusercontent.com/assets/21324210/23054624/78cf815c-f524-11e6-84b4-8b21158c0741.png)  
  <br> 
 
-### **19. オーダー一覧が開きました**  
+### <a name="sec19">**19. オーダー一覧が開きました**  
 　![ss20161006-131126_order一覧](https://cloud.githubusercontent.com/assets/21324210/19501017/18e935e0-95dd-11e6-929a-edf7885bbfa2.png)  
  <br> 
 
@@ -97,14 +113,17 @@
 　オーダー一覧から承認したいオーダーを選択します。  
 　![20-ss20170217-154029_](https://cloud.githubusercontent.com/assets/21324210/23055799/2566faca-f52b-11e6-9df6-f7f288b491cf.png)  
  <br> 
+
 　選択したオーダーの詳細が開きます。  
 　右上の［OFF］のボタンをタップして［ON］にすると、オーダーが「承認」になります。  
 　![20-ss20170217-154046_](https://cloud.githubusercontent.com/assets/21324210/23055801/28bac67a-f52b-11e6-9bea-66cf5b8f6e20.png)
 　![20-ss20170217-154054_](https://cloud.githubusercontent.com/assets/21324210/23055804/2b964a18-f52b-11e6-9e5d-2139e076f17a.png)  
  <br> 
+
 　オーダー一覧に戻ると、「承認」に変わっています。  
 　![20-ss20170217-154113_](https://cloud.githubusercontent.com/assets/21324210/23055809/2ec3c698-f52b-11e6-97ea-1da83cd25af1.png)  
  <br> 
+
 ※オーダーを自動承認したい場合は、アプリの「設定」内、「オーダー自動承認」ページにて設定を変更してください。  
  <br> 
 
@@ -112,10 +131,12 @@
 　オーダー一覧から停止したいオーダーを選択します。  
 　![21-ss20170217-164235_](https://cloud.githubusercontent.com/assets/21324210/23058034/4c4b0022-f536-11e6-8099-a410699653f4.png)  
  <br> 
+
 　選択したオーダーの詳細が開きます。  
 　右上の［ON］のボタンをタップして［OFF］にすると、オーダーが「停止」になります。  
 　![21-ss20170217-164314_](https://cloud.githubusercontent.com/assets/21324210/23058037/50461306-f536-11e6-8650-5e9ac6be8566.png)
 　![21-ss20170217-164320_](https://cloud.githubusercontent.com/assets/21324210/23058041/52d04326-f536-11e6-97be-0ede96d19f64.png)
  <br> 
+
 　オーダー一覧に戻ると、「停止」に変わっています。  
  <br> 
