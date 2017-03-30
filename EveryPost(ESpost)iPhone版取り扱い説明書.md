@@ -14,7 +14,8 @@ ________
 
 ## インストールからアカウント新規作成、オーダー一覧表示まで  
 
-### <a name="sec1">**1. AppStoreから「everysense」を検索し、「ESPost」を選択します**  
+### <a name="sec1">**1. AppStoreからアプリをインストール**  
+AppStoreから「everysense」を検索し、「ESPost」を選択します。  
 ［インストール］をタップします。  
 　![1_img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/23049617/a3223eaa-f500-11e6-807c-285289af766d.png)  
  <br> 
@@ -29,8 +30,9 @@ ________
 　![img_0199_install](https://cloud.githubusercontent.com/assets/21324210/19465432/460111b8-953f-11e6-99a1-288d92b778fb.png)  
  <br> 
 
-### <a name="sec3">**3. インストールが完了しました**  
- ［開く］をタップします。  
+### <a name="sec3">**3. アプリの起動**  
+インストールが完了しました。  
+［開く］をタップします。  
 　![3_img_0200_inatall _](https://cloud.githubusercontent.com/assets/21324210/23049621/a65bfaac-f500-11e6-945b-9537bce629e4.png)  
  <br> 
 
