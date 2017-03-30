@@ -119,7 +119,6 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
 右上のメニューボタンをタップ(クリック)すると設定メニューが表示されます。  
 ![07_p07everystamp _a](https://cloud.githubusercontent.com/assets/21324210/22918469/deeeff16-f2cd-11e6-8915-193e5de56572.jpg)  
 ![07_p07everystamp _b](https://cloud.githubusercontent.com/assets/21324210/22918471/e2dabb7e-f2cd-11e6-9dd8-e28b24ecc9cc.jpg)  
- <br> 
 
 
 ### <a name="sec3-3">**3-3. 無線LAN接続設定**  
@@ -129,6 +128,7 @@ EveryStampの初期SSID：everystampXXXX(XXXXは任意の数字)を選んで，�
 
 注意1：[接続]をクリックしてブラウザがエラー表示になった場合は、ブラウザを再読み込みしてください。  
 注意2：「✔」が表示されない場合には、APとの無線LAN接続ができていません。  
+ <br> 
  <br> 
 
 
