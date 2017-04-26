@@ -1,14 +1,15 @@
 ［目次］  
 * インストールからアカウント新規作成、オーダー一覧表示まで
-    * [アプリをインストール](#sec1)
-    * [アプリを開く](#sec3)
-    * [アプリの起動](#sec5)
-    * [アカウントの新規登録](#sec6)
-    * [アカウント登録のメール受信](#sec10)
-    * [オーナー登録画面](#sec13)
-    * [アプリにログイン](#sec18)
-    * [オーダー一覧](#sec19)
+    * [アプリをインストール](#sec1-1)
+    * [アプリを開く](#sec1-3)
+    * [アプリの起動](#sec1-5)
+    * [アカウントの新規登録](#sec1-6)
+    * [アカウント登録のメール受信](#sec1-10)
+    * [オーナー登録画面](#sec1-13)
+    * [アプリにログイン](#sec1-18)
+    * [オーダー一覧](#sec1-19)
 * オーダーに関するその他の機能（※準備中）
+    * オーダー一覧・画面説明(#sec2-list)
     * オーダー一覧の更新
     * オーダーの詳細
     * オーダーの承認
@@ -40,7 +41,7 @@ ________
 
 ## インストールからアカウント新規作成、オーダー一覧表示まで  
 
-### <a name="sec1">**1. AppStoreからアプリをインストール**  
+### <a name="sec1-1">1. AppStoreからアプリをインストール
 AppStoreから「everysense」を検索し、「ESPost」を選択します。  
 ［インストール］をタップします。  
 　![1_img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/23049617/a3223eaa-f500-11e6-807c-285289af766d.png)  
@@ -52,89 +53,104 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ![1_img_0336_install2](https://cloud.githubusercontent.com/assets/21324210/23691554/8c2f6edc-040c-11e7-8890-e5e7915ae334.png)  
  <br> 
 
-### **2. インストール中です**  
+### 2. インストール中です
 　![img_0199_install](https://cloud.githubusercontent.com/assets/21324210/19465432/460111b8-953f-11e6-99a1-288d92b778fb.png)  
  <br> 
 
-### <a name="sec3">**3. アプリの起動**  
+### <a name="sec1-3">3. アプリの起動
 インストールが完了しました。  
 ［開く］をタップします。  
 　![3_img_0200_inatall _](https://cloud.githubusercontent.com/assets/21324210/23049621/a65bfaac-f500-11e6-945b-9537bce629e4.png)  
  <br> 
 
-### **4. 通知の送信の確認ダイアログが表示されます**  
+### 4. 通知の送信の確認ダイアログが表示されます
 ［OK］をタップします（同意します。）  
 　![img_0201_アカウント登録](https://cloud.githubusercontent.com/assets/21324210/19464237/891d0628-9535-11e6-9415-4d207c4f166a.png)  
  <br> 
 
-### <a name="sec5">**5. アプリが起動します**  
+### <a name="sec1-5">5. アプリが起動します
  アカンウト新規作成は［新規登録］をタップします。  
 　![img_0202_](https://cloud.githubusercontent.com/assets/21324210/19465436/4d79f090-953f-11e6-8525-cd4faca8157d.png)  
  <br> 
 
-### <a name="sec6">**6. アカウント登録画面が開きます**  
+### <a name="sec1-6">6. アカウント登録画面が開きます
 　![img_0203_](https://cloud.githubusercontent.com/assets/21324210/19465457/6451ca5e-953f-11e6-8eaa-f308fdc275aa.png)  
  <br> 
 
-### <a name="sec7">**7. 必須項目を入力します**  
+### <a name="sec1-7">7. 必須項目を入力します
 　![img_0204_](https://cloud.githubusercontent.com/assets/21324210/19465458/68efc804-953f-11e6-85f7-7eb356b7ad11.png)  
  <br> 
 
-### **8. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします**  
+### 8. 「利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします
 　![8a_IMG_0205_規約](https://cloud.githubusercontent.com/assets/21324210/22195499/ae9a1a6a-e18b-11e6-91b8-2443ba3b1c64.png)
 　![8b_img_0205-2 0233 _](https://cloud.githubusercontent.com/assets/21324210/23049625/ad3901e4-f500-11e6-8449-c99491c5b691.png)  
  <br> 
 
-### **9. ［登録］ボタンをタップします**  
+### 9. ［登録］ボタンをタップします
 　![9_img_0233_](https://cloud.githubusercontent.com/assets/21324210/23049629/b0540e1e-f500-11e6-80c9-09e4e0b6414e.png)  
  <br> 
 
-### <a name="sec10">**10. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます**  
+### <a name="sec1-10">10. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます
 ”メールタイトル：アカウントの登録方法”  
 　![img_0207_登録メール送信](https://cloud.githubusercontent.com/assets/21324210/19464744/d4f9800e-9539-11e6-959b-a1e4b56b62a7.png)  
  <br> 
 
-### **11. 届いたメール内の「登録」Linkをタップします**  
+### 11. 届いたメール内の「登録」Linkをタップします
 ”メールタイトル：アカウントの登録方法”  
 　![11_img_0208_ link](https://cloud.githubusercontent.com/assets/21324210/23049793/d31e8860-f501-11e6-8820-9b9e4a0faf80.png)  
  <br> 
 
-### **12. アカウントの登録が完了しました**  
+### 12. アカウントの登録が完了しました
 次に［情報登録］をタップします。  
 　![12_img_0209_link click](https://cloud.githubusercontent.com/assets/21324210/23049633/b5a6b556-f500-11e6-9eb4-7c1b635e1a5e.png)  
  <br> 
 
-### <a name="sec13">**13. オーナー登録画面が開きます**  
+### <a name="sec1-13">13. オーナー登録画面が開きます
 　![img_0211_owner登録1](https://cloud.githubusercontent.com/assets/21324210/19464755/deaa0f4c-9539-11e6-8ed3-d94b16d38a75.png)  
  <br> 
 
-### **14. 項目を入力していきます**  
+### 14. 項目を入力していきます
 　![img_0212_owner登録2](https://cloud.githubusercontent.com/assets/21324210/19464760/e175deea-9539-11e6-8dd1-1e19aa5662a6.png)  
  <br> 
 
-### **15. 項目を入力していきます**  
+### 15. 項目を入力していきます
 　![15a_img_0213_owner登録3](https://cloud.githubusercontent.com/assets/21324210/22195521/bfbf2966-e18b-11e6-92d2-5bde469ea3f1.png)
 　![15b_img_0214_owner登録4](https://cloud.githubusercontent.com/assets/21324210/22195526/c4032c3e-e18b-11e6-9c1a-66c6270041e9.png)  
  <br> 
 
-### **16. ※指定されたキーワード入力があれば、入力します**  
+### 16. ※指定されたキーワード入力があれば、入力します
 ［登録する］をタップします。  
 　![img_0215_owner登録5](https://cloud.githubusercontent.com/assets/21324210/19464797/105da8dc-953a-11e6-81fe-00806b444f5c.png)  
  <br> 
 
-### **17. 情報登録が完了しました**  
+### 17. 情報登録が完了しました
 　![17a_img_0216_owner登録6完了](https://cloud.githubusercontent.com/assets/21324210/22195313/a9f46494-e18a-11e6-8641-64b8d1d15a01.png)
 　![17b_img_0217_はじめに](https://cloud.githubusercontent.com/assets/21324210/22195317/b007e798-e18a-11e6-83f2-d592684fee1f.png)  
  <br> 
 
-### <a name="sec18">**18. アプリを再度開き、[No7](#sec7)で入力したログイン名とパスワードでログインします**  
+### <a name="sec1-18">18. アプリを再度開き、[No7](#sec1-7)で入力したログイン名とパスワードでログインします
 アプリを再度開き［ログイン］をタップします。  
 　![18_img_0202_](https://cloud.githubusercontent.com/assets/21324210/23050488/f74f84ba-f505-11e6-98ec-19a6779402fa.png)  
  <br> 
 
-[No.7](#sec7)で入力したログイン名とパスワードでログインします。  
+[No.7](#sec1-7)で入力したログイン名とパスワードでログインします。  
 　![18-b_img_0152](https://cloud.githubusercontent.com/assets/21324210/23050492/fd3e5054-f505-11e6-89eb-e3e222669175.PNG)  
  <br> 
 
-### <a name="sec19">**19. オーダー一覧が開きました**  
+### <a name="sec1-19">19. オーダー一覧が開きました
 　![img_0224_アプリ起動](https://cloud.githubusercontent.com/assets/21324210/19464805/1b085980-953a-11e6-92dc-6bbd324f76e0.png)  
+ <br> 
+ <br> 
+
+- - - - - - 
+
+
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+
