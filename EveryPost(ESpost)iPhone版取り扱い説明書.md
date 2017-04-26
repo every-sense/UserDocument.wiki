@@ -10,7 +10,7 @@
     * [オーダー一覧](#sec1-19)
 * オーダーに関するその他の機能（※準備中）
     * [オーダー一覧・画面説明](#sec2-list)
-    * オーダー一覧の更新
+    * [オーダー一覧の更新](#sec2-update)
     * オーダーの詳細
     * オーダーの承認
     * オーダーの停止
@@ -172,9 +172,15 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ![p03_1-3](https://cloud.githubusercontent.com/assets/21324210/25414553/fb655fce-2a6c-11e7-819e-f02acf276ab7.jpg)  
  <br> 
 
+
+## <a name="sec2-update">オーダー一覧の更新
+アプリを開いたままの状態のとき、オーダー一覧画面は自動では更新されません。  
+アプリを開いたまま、新着オーダーがあるかの確認はオーダー一覧画面を更新してください。    
+![p04_2-1 _85](https://cloud.githubusercontent.com/assets/21324210/25416201/84e7831c-2a77-11e7-8c56-26007928ec2d.jpg)  
+![p05_2-2 _85](https://cloud.githubusercontent.com/assets/21324210/25416205/8782df04-2a77-11e7-80fe-64d8ca442b2e.jpg)  
+![p06_2-3 _85](https://cloud.githubusercontent.com/assets/21324210/25416208/8a008b3c-2a77-11e7-8a41-8ca32335f8dc.jpg)  
  <br> 
- <br> 
- <br> 
+
  <br> 
  <br> 
  <br> 
