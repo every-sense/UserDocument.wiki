@@ -45,6 +45,7 @@ ________
 AppStoreから「everysense」を検索し、「ESPost」を選択します。  
 ［インストール］をタップします。  
 （インストール用QRコードは[こちら](#QR)）  
+
 　![1_img_0198_install1](https://cloud.githubusercontent.com/assets/21324210/23049617/a3223eaa-f500-11e6-807c-285289af766d.png)  
  <br> 
 
@@ -55,7 +56,10 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
  <br> 
 
 <a name="QR">**＊ESPost ダウンロードQRコード**  
+
 ![qr_appstore_post](https://cloud.githubusercontent.com/assets/21324210/24785253/4df4e4dc-1b93-11e7-88ae-ca633e21d09f.jpg)　　
+ <br> 
+ <br> 
  <br> 
 
 
