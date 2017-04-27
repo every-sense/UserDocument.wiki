@@ -199,8 +199,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 ### 2.オーダー詳細画面が開きました
 タップしたオーダーの詳細画面が開きました。  
-![p08_3-2 _80](https://cloud.githubusercontent.com/assets/21324210/25470927/7f71712a-2b5f-11e7-88b8-7cd6a0f12e10.jpg)  
-
+![p08_3-2 _80](https://cloud.githubusercontent.com/assets/21324210/25471859/df0c1b4a-2b63-11e7-9e13-1c2f88a709c8.jpg)  
 オーダー一覧に戻る場合は、左上の「＜」をタップします。  
 フリックで下にスクロールします。  
  <br> 
