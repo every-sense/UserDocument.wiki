@@ -199,26 +199,28 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 ### 2.オーダー詳細画面が開きました
 タップしたオーダーの詳細画面が開きました。  
+![p08_3-2 _80](https://cloud.githubusercontent.com/assets/21324210/25470927/7f71712a-2b5f-11e7-88b8-7cd6a0f12e10.jpg)  
+
 オーダー一覧に戻る場合は、左上の「＜」をタップします。  
 フリックで下にスクロールします。  
+ <br> 
 
 ### オーダーの詳細画面の項目説明
 ※用語については「[ファームオーナー関連用語]()」を併せてご参照ください。  
  <br> 
 
 #### （A）ポイント付与なしのオーダーの場合
-![p08_3-2 2_85](https://cloud.githubusercontent.com/assets/21324210/25468975/6000e984-2b54-11e7-96b6-8bd1e7a98dcf.jpg)  
-
-![p09_3-3 3_85](https://cloud.githubusercontent.com/assets/21324210/25468980/62611528-2b54-11e7-9919-201539a13088.jpg)  
+![p09_3-3 2_85](https://cloud.githubusercontent.com/assets/21324210/25470929/825d6330-2b5f-11e7-82b8-09de1b1ed727.jpg)  
+![p10_3-3 3_85](https://cloud.githubusercontent.com/assets/21324210/25470934/850ee784-2b5f-11e7-95a0-c13af830e975.jpg)  
+![p11_3-4 3_85](https://cloud.githubusercontent.com/assets/21324210/25470937/87fdc2d0-2b5f-11e7-8368-175b17f5bd67.jpg)  
  <br> 
-
 
 #### （B）ポイント付与ありオーダーの場合
  <br> 
 
- <br> 
- <br> 
 
+ <br> 
+ <br> 
 
 
 ## <a name="sec2-approve">オーダーの承認
