@@ -492,7 +492,6 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ![p56_ - 5_80](https://cloud.githubusercontent.com/assets/21324210/25608316/5e49cb88-2f55-11e7-91ad-11e94d71b925.jpg)  
 ![p57_ - 6_80](https://cloud.githubusercontent.com/assets/21324210/25610024/8535095e-2f5c-11e7-88d8-72747d503b28.jpg)  
 ![p58_ - 7_80](https://cloud.githubusercontent.com/assets/21324210/25608332/6952c4da-2f55-11e7-8bb6-c83704876b59.jpg)  
-![p59_ - 8_80](https://cloud.githubusercontent.com/assets/21324210/25610025/87ff1490-2f5c-11e7-974b-2ded2a80ea41.jpg)  
 ![p60_ - 9_80](https://cloud.githubusercontent.com/assets/21324210/25608343/71b225ee-2f55-11e7-9a2c-7b1555cbf345.jpg)  
 ![p61_ - 10_80](https://cloud.githubusercontent.com/assets/21324210/25608347/75585948-2f55-11e7-911a-ab4f0d3ef818.jpg)  
 
