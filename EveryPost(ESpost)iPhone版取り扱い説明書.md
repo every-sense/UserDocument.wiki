@@ -19,7 +19,7 @@
     * [シェアードシークレットについて](#sec2-shared)
 * 設定（準備中）
     * [デバイス設定](#sec3-device)
-    * アカウント設定
+    * [アカウント設定](#sec3-account)
     * 通知設定
     * オーダー自動承認設定
 * 稼働状態（準備中）
@@ -473,11 +473,55 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 
+## <a name="sec3-account">アカウントの設定
 
-
-
-
+### 1.アカウント設定をタップする
+「[設定](#sec3)」画面の「アカウント設定」をタップすると、アカウント設定画面が開きます。  
+アカウント設定を行えます。  
+![p52_ - 1_80](https://cloud.githubusercontent.com/assets/21324210/25608288/4ce8c7d6-2f55-11e7-8ce9-853f20c0c6af.jpg)  
  <br> 
+
+
+### 2.アカウント設定画面
+アカウント設定画面が開きました。  
+アカウント登録時の設定の変更や更新などができます。  
+※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
+![p53_ - 2_80](https://cloud.githubusercontent.com/assets/21324210/25608293/50da15ac-2f55-11e7-8be6-0ddfce367be7.jpg)  
+![p54_ - 3_80](https://cloud.githubusercontent.com/assets/21324210/25608305/54387f2c-2f55-11e7-9aef-497c0dcd9c9c.jpg)  
+![p55_ - 4_80](https://cloud.githubusercontent.com/assets/21324210/25608312/5903ef5a-2f55-11e7-8a86-9b46b58d929b.jpg)  
+![p56_ - 5_80](https://cloud.githubusercontent.com/assets/21324210/25608316/5e49cb88-2f55-11e7-91ad-11e94d71b925.jpg)  
+![p57_ - 6_80](https://cloud.githubusercontent.com/assets/21324210/25608322/63b4237a-2f55-11e7-9dae-d098a936f63a.jpg)  
+![p58_ - 7_80](https://cloud.githubusercontent.com/assets/21324210/25608332/6952c4da-2f55-11e7-8bb6-c83704876b59.jpg)  
+![p59_ - 8_80](https://cloud.githubusercontent.com/assets/21324210/25608335/6d9d4f24-2f55-11e7-8e8b-f4a06f8af383.jpg)  
+![p60_ - 9_80](https://cloud.githubusercontent.com/assets/21324210/25608343/71b225ee-2f55-11e7-9a2c-7b1555cbf345.jpg)  
+![p61_ - 10_80](https://cloud.githubusercontent.com/assets/21324210/25608347/75585948-2f55-11e7-911a-ab4f0d3ef818.jpg)  
+
+・「公開／非公開」スイッチがある項目のうち、「表示名」，「郵便番号」，「住所2」以外の項目は、レストランオーナーがレシピを作成時の検索のキーとなります。  
+例えば、性別=男性を設定し「非公開」設定とした場合、レストランオーナーが「男性」の情報が欲しいレシピを作成したときにそのレシピの検索対象から外れます（非公開のため、検索に掛からなくなります）。  
+性別未設定の場合も、レストランオーナーが性別を指定しての情報が欲しいレシピを作成したときの対象から外れます。  
+
+・キーワードは複数設定できます。キーワードとキーワードの間はブランク、「,」のどちらでも可能です。  
+ <br> 
+
+### 3.キーワード設定について
+キーワードは複数設定できます。キーワードとキーワードの間はブランク、「,」のどちらでも可能です。  
+キーワードを指定したときの、動きを見てみましょう。  
+
+このアカウントでは「#tester」というキーワードが設定されています。  
+![p62_ - 11_80](https://cloud.githubusercontent.com/assets/21324210/25608357/7bc89676-2f55-11e7-885a-8c4c3c37c46c.jpg)  
+レストランオーナーが、この「#tester」を検索のキーワードにした場合、このアカウントが対象として検索されます。  
+ <br> 
+
+レストランオーナーのレスト作成画面での検索では、このようになります。  
+![p63_ - 12_80](https://cloud.githubusercontent.com/assets/21324210/25608362/80ca92dc-2f55-11e7-90dd-bd51feb0fcce.jpg)  
+「#tester」のキーワード設定されているアカウント（もしくは対象デバイス）が5件ありました。  
+ <br> 
+
+
+
+
+
+
 
  <br> 
 
