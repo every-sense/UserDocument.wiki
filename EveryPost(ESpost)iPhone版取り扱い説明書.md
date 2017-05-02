@@ -418,7 +418,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ### 2.デバイス設定画面
 デバイス設定画面が開きました。  
 センサーごとに、データ送信を停止する設定などができます。  
-※各用語については、「[ファームオーナー関連用語]()」を合わせてご参照ください。  
+※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
 ![p45_ - 2_80](https://cloud.githubusercontent.com/assets/21324210/25600238/b45a296a-2f1d-11e7-87fc-4e513065ba6e.jpg)  
 ![p46_ - 3_80](https://cloud.githubusercontent.com/assets/21324210/25600242/b6bf1c88-2f1d-11e7-996a-1b87ff5f9e8d.jpg)  
 ※［高度な設定］については、後述します。  
