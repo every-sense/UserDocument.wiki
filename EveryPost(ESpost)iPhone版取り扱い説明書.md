@@ -518,7 +518,6 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 
-
 ## <a name="sec3-notification">通知設定
 
 ### 1.通知設定をタップする
@@ -526,7 +525,6 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 通知に関する設定の変更を行えます。  
 ![p63_ - 1_80](https://cloud.githubusercontent.com/assets/21324210/25788469/4d21fbda-33e4-11e7-867c-50a527c891c5.jpg)  
  <br> 
-
 
 ### 2.通知設定画面
 通知設定画面が開きました。  
@@ -544,7 +542,30 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 
+## <a name="sec3-auto-confirm">オーダー自動承認設定
+
+### 1.オーダー自動承認設定をタップする
+「[設定](#sec3)」画面の「オーダー自動承認設定」をタップすると、オーダー自動承認設定画面が開きます。  
+自動承認に関する設定の変更を行えます。  
+![p66_ - 1_80](https://cloud.githubusercontent.com/assets/21324210/25790705/edebc206-33f5-11e7-8cb7-7f08dfa63bf1.jpg)  
  <br> 
+
+### 2.オーダー自動承認設定画面
+オーダー自動承認設定画面が開きました。  
+オーダー自動承認設定のスイッチのデフォルトは「OFF」です。  
+※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
+![p67_ - 2_80](https://cloud.githubusercontent.com/assets/21324210/25790708/f139b792-33f5-11e7-9dac-1946ba443d96.jpg)  
+ <br> 
+
+自動承認したい項目のスイッチをタップして、設定をONに変更します。  
+![p68_ - 3_80](https://cloud.githubusercontent.com/assets/21324210/25790710/f3babb42-33f5-11e7-8849-fb6710e21b61.jpg)  
+設定変更が完了したら、左上の「＜」をタップして、設定画面に戻ります。  
+画面を戻るときに設定が保存（更新）されます。  
+ <br> 
+
+
+
+
 
  <br> 
  <br> 
