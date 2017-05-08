@@ -20,7 +20,7 @@
 * 設定（準備中）
     * [デバイス設定](#sec3-device)
     * [アカウント設定](#sec3-account)
-    * 通知設定()
+    * [通知設定](#sec3-notification)
     * オーダー自動承認設定
 * 稼働状態（準備中）
 * ポイント（準備中）
@@ -519,17 +519,27 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 
-## <a name="sec3-confirm">通知設定
+## <a name="sec3-notification">通知設定
 
 ### 1.通知設定をタップする
 「[設定](#sec3)」画面の「通知設定」をタップすると、通知設定画面が開きます。  
 通知に関する設定の変更を行えます。  
+![p63_ - 1_80](https://cloud.githubusercontent.com/assets/21324210/25788469/4d21fbda-33e4-11e7-867c-50a527c891c5.jpg)  
+ <br> 
 
 
 ### 2.通知設定画面
 通知設定画面が開きました。  
-通知設定のスイッチのデフォルト設定は「ON」です。  
+通知設定のスイッチのデフォルトは「ON」です。  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
+![p64_ - 2_80](https://cloud.githubusercontent.com/assets/21324210/25788471/4fdaf5ca-33e4-11e7-8e87-fa1a2f27533b.jpg)  
+ <br> 
+
+通知をOFFにしたい項目のスイッチをタップして、設定を変更します。  
+![p65_ - 3_80](https://cloud.githubusercontent.com/assets/21324210/25788472/522630f6-33e4-11e7-8894-8a2d9f587c4c.jpg)  
+設定変更が完了したら、左上の「＜」をタップして、設定画面に戻ります。  
+画面を戻るときに設定が保存（更新）されます。  
+ <br> 
 
 
 
