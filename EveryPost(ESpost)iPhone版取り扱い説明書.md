@@ -24,7 +24,7 @@
     * [オーダー自動承認設定](#sec3-auto-confirm)
     * [高度な設定](#sec3-advanced)
 * [稼働状態](#sec4)
-* ポイント（準備中）
+* [ポイント](#sec5-point)
 * その他の機能（準備中）
     * バージョンの確認
     * 企業情報
@@ -562,7 +562,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 設定変更が完了したら、左上の「＜」をタップして、設定画面に戻ります。  
 画面を戻るときに設定が保存（更新）されます。  
  <br> 
-
+ <br> 
 
 
 
@@ -605,6 +605,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 プルダウンメニューからセンサーを選択し、［完了］をタップ後、［追加］ボタンをタップして、センサーが追加されます。  
 最後に［更新］ボタンをタップして、ファーム情報を更新します。  
  <br> 
+ <br> 
 
 
 
@@ -629,10 +630,72 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ![p78_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25832680/f54001b4-34a6-11e7-9098-5c27d94659ed.jpg)  
 他の稼働中のオーダーが表示されました。  
  <br> 
+ <br> 
+
+
+- - - - - - 
+# <a name="sec5-point">ポイント
+画面下の「ポイント」をタップすると、ポイントに関する情報を参照できます。  
+![p79_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25839311/1dd74bca-34d2-11e7-92f7-a06760ec94f6.jpg)  
+ <br> 
+
+### 1.「ポイント」画面が開きました
+![p80_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25839316/20831b38-34d2-11e7-9cf1-6f95ab9efe56.jpg)  
+下に画面が続きます。スクロールします。  
+ <br> 
+
+「ポイント履歴」欄では、「ポイント受領履歴」と「ポイント利用履歴」がタブ切り替えで参照できます。  
+![p81_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25839323/245abb1c-34d2-11e7-9356-722db4397915.jpg)  
+「ポイント利用履歴」タブをタップします。  
+ <br> 
+
+「ポイント利用履歴」タブが開きました。  
+![p82_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25839326/26beb5e8-34d2-11e7-9126-d8c33e459b3c.jpg)  
+ポイントを利用する場合は、［ポイント利用］ボタンをタップします。  
+ <br> 
+
+### 2.ポイントを利用する
+［ポイント利用］ボタンをタップして、「ポイント利用」画面が開きました。  
+![p83_ 5_80](https://cloud.githubusercontent.com/assets/21324210/25839330/29b6bd0e-34d2-11e7-9fb5-b17a3cbdfb69.jpg)  
+下に画面が続きます。スクロールします。  
+ <br> 
+
+注意書きをよく読んでください。  
+![p84_ 6_80](https://cloud.githubusercontent.com/assets/21324210/25839339/31c11422-34d2-11e7-97db-6c4e958a3228.jpg)  
+下に画面が続きます。スクロールします。  
+ <br> 
+
+［PointExchangeへポイントを移行する］ボタンをタップします。  
+![p85_ 7_80](https://cloud.githubusercontent.com/assets/21324210/25839343/34786d3c-34d2-11e7-9419-ab918dec58b7.jpg)  
+ <br> 
+
+「PointExchangeへポイントを移行」画面が開きました。  
+![p86_ 8_80](https://cloud.githubusercontent.com/assets/21324210/25839350/39b3582a-34d2-11e7-8078-e11b9c94c12c.jpg)  
+ポイント移行申請のための注意書きをよく読んでください。  
+
+下に画面が続きます。スクロールします。  
+ <br> 
+
+「PointExchangeID」と「移行ポイント数」を入力して、［ポイント移行申請］ボタンをタップしてください。  
+![p87_ 9_80](https://cloud.githubusercontent.com/assets/21324210/25839352/3c431a30-34d2-11e7-9fa9-a51c10202d44.jpg)  
+※PointExchangeIDをご自身で事前にご用意ください。  
+※ PointExchangeIDを間違って入力した場合、そのIDが存在したときはその口座にポイントが移行されます。十分ご注意ください。  
+※移行申請後のキャンセルはできません。ご注意ください。  
+ <br> 
+ <br> 
+ <br> 
 
 
 
 - - - - - - 
+# <a name="sec5-point">ポイント
+ <br> 
+
+
+ <br> 
+ <br> 
+ <br> 
+ <br> 
  <br> 
  <br> 
 
