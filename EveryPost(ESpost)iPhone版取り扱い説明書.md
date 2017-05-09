@@ -17,7 +17,7 @@
     * [オーダーの稼働](#sec2-work)
     * [オーダーの削除](#sec2-delete)
     * [シェアードシークレットについて](#sec2-shared)
-* 設定（準備中）
+* 設定
     * [デバイス設定](#sec3-device)
     * [アカウント設定](#sec3-account)
     * [通知設定](#sec3-notification)
@@ -610,11 +610,29 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 - - - - - - 
 # <a name="sec4">稼働状態
+画面下の「稼働状態」をタップすると現在稼働中のオーダーが参照できます。  
+![p75_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25832672/ed57a1dc-34a6-11e7-8b07-a5d796bd29ad.jpg)  
+「稼働状態」をタップします。  
+
+現在稼働中のオーダーが表示されました。  
+![p76_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25832676/f0784a1a-34a6-11e7-95c9-dc618d6667e0.jpg)  
+現在稼働中のオーダーが複数ある場合、横スワイプで別の稼働中オーダーが参照できます。  
+（表示順は、稼働が古いオーダー順です。）  
+
+下に画面が続きます。  
+下にスクロールします。  
+![p77_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25832678/f2f0501c-34a6-11e7-84db-9098d94b4d03.jpg)  
+データ送信した日付や件数が棒グラフで表示されています。  
+※グラフの表示日付はUTCです  
+
+複数の稼働中のオーダーがあるので、横にスワイプします。  
+![p78_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25832680/f54001b4-34a6-11e7-9098-5c27d94659ed.jpg)  
+他の稼働中のオーダーが表示されました。  
+ <br> 
 
 
 
-
-
+- - - - - - 
  <br> 
  <br> 
 
