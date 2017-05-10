@@ -23,13 +23,13 @@
     * [通知設定](#sec3-notification)
     * [オーダー自動承認設定](#sec3-auto-confirm)
     * [高度な設定](#sec3-advanced)
-* [稼働状態](#sec4)
-* [ポイント](#sec5-point)
+* [稼働状態](#working-state)
+* [ポイント](#point)
 * その他の機能（準備中）
-    * バージョンの確認
-    * 企業情報
-    * 利用規約
-    * プライバシーポリシー
+    * [バージョンの確認](#version)
+    * [企業情報](#corporate)
+    * [利用規約](#TOS)
+    * [プライバシーポリシー](#policy)
     * お問い合わせ
     * FAQ
     * 音声ガイダンス
@@ -610,7 +610,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 - - - - - - 
-# <a name="sec4">稼働状態
+# <a name="working-state">稼働状態
 画面下の「稼働状態」をタップすると現在稼働中のオーダーが参照できます。  
 ![p75_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25832672/ed57a1dc-34a6-11e7-8b07-a5d796bd29ad.jpg)  
 「稼働状態」をタップします。  
@@ -634,7 +634,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 - - - - - - 
-# <a name="sec5-point">ポイント
+# <a name="point">ポイント
 画面下の「ポイント」をタップすると、ポイントに関する情報を参照できます。  
 ![p79_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25839311/1dd74bca-34d2-11e7-92f7-a06760ec94f6.jpg)  
  <br> 
@@ -688,10 +688,66 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 - - - - - - 
-# <a name="sec5-point">ポイント
+# <a name="version">バージョンの確認
+「[設定](#sec3)」画面内の「バージョン」をタップすると、インストールしているEveryPostアプリのバージョンが確認できます。  
+
+「バージョン」をタップします。  
+![p88_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25881411/c4e50556-3577-11e7-9144-341e3f5b1cc5.jpg)  
+
+バージョンが表示されます。  
+![p89_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881414/c79cd404-3577-11e7-9001-f79417fc0793.jpg)  
+左上の「＜」をタップすると、前画面に戻ります。  
+ <br> 
+ <br> 
+
+- - - - - - 
+# <a name="corporate">企業情報
+「[設定](#sec3)」画面内の「企業情報」をタップすると、EverySenseのWebサイトが開きます。  
+
+「企業情報」をタップします。  
+![p90_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25881418/cacfc9a6-3577-11e7-9d02-d1ef1bdf65fb.jpg)  
+
+EverySenseのWebサイトが開きます。  
+![p91_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881421/cd99220e-3577-11e7-8966-9ca36817e50d.jpg)  
+左上の「＜」をタップすると、前画面に戻ります。  
+ <br> 
+ <br> 
+
+- - - - - - 
+# <a name="TOS">利用規約
+「[設定](#sec3)」画面内の「利用規約」をタップすると、利用規約ページが開きます。  
+
+「利用規約」をタップします。  
+![p92_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25881425/d3708f78-3577-11e7-9ea1-687618acb77c.jpg)  
+
+利用規約ページが開きます。  
+![p93_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881426/d7a907e6-3577-11e7-8d7d-0fe9f8475388.jpg)  
+左上の「＜」をタップすると、前画面に戻ります。  
+ <br> 
  <br> 
 
 
+- - - - - - 
+# <a name="poricy">プライバシーポリシー
+「[設定](#sec3)」画面内の「プライバシーポリシー」をタップすると、プライバシーポリシーページが開きます。  
+ <br> 
+
+「プライバシーポリシー」をタップします。  
+![p94_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25881434/e036a40e-3577-11e7-9a84-caaa2a41f367.jpg)  
+
+プライバシーポリシーページが開きます。  
+![p95_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881436/e46ad8f6-3577-11e7-919e-7703785f29a3.jpg)  
+ <br> 
+ <br> 
+
+
+
+- - - - - - 
+# <a name="inquiry">お問い合わせ
+「[設定](#sec3)」画面内の「お問い合わせ」をタップすると、お問い合わせフォームが開きます。  
+ <br> 
+
+「お問い合わせ」をタップします。  
  <br> 
  <br> 
  <br> 
