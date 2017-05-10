@@ -38,7 +38,7 @@
 
 ________
 
-# EveryPost(ESPost) - iPhone版 の使い方
+# EveryPost(ESpost)iPhone版取り扱い説明書
  <br> 
 
 ## インストールからアカウント新規作成、オーダー一覧表示まで  
