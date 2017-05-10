@@ -25,14 +25,15 @@
     * [高度な設定](#sec3-advanced)
 * [稼働状態](#working-state)
 * [ポイント](#point)
-* その他の機能（準備中）
+* その他の機能
     * [バージョンの確認](#version)
     * [企業情報](#corporate)
     * [利用規約](#TOS)
     * [プライバシーポリシー](#policy)
-    * お問い合わせ
-    * FAQ
-    * 音声ガイダンス
+    * [お問い合わせ](#inquiry)
+    * [FAQ](#FAQ)
+    * [音声ガイダンス](#voice)
+ <br> 
 
 
 ________
@@ -631,6 +632,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 他の稼働中のオーダーが表示されました。  
  <br> 
  <br> 
+ <br> 
 
 
 - - - - - - 
@@ -696,9 +698,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 バージョンが表示されます。  
 ![p89_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881414/c79cd404-3577-11e7-9001-f79417fc0793.jpg)  
-左上の「＜」をタップすると、前画面に戻ります。  
+左上の「＜」をタップすると、設定画面に戻ります。  
  <br> 
  <br> 
+ <br> 
+
 
 - - - - - - 
 # <a name="corporate">企業情報
@@ -709,9 +713,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 EverySenseのWebサイトが開きます。  
 ![p91_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881421/cd99220e-3577-11e7-8966-9ca36817e50d.jpg)  
-左上の「＜」をタップすると、前画面に戻ります。  
+左上の「＜」をタップすると、設定画面に戻ります。  
  <br> 
  <br> 
+ <br> 
+
 
 - - - - - - 
 # <a name="TOS">利用規約
@@ -722,7 +728,8 @@ EverySenseのWebサイトが開きます。
 
 利用規約ページが開きます。  
 ![p93_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881426/d7a907e6-3577-11e7-8d7d-0fe9f8475388.jpg)  
-左上の「＜」をタップすると、前画面に戻ります。  
+左上の「＜」をタップすると、設定画面に戻ります。  
+ <br> 
  <br> 
  <br> 
 
@@ -737,9 +744,10 @@ EverySenseのWebサイトが開きます。
 
 プライバシーポリシーページが開きます。  
 ![p95_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881436/e46ad8f6-3577-11e7-919e-7703785f29a3.jpg)  
+左上の「＜」をタップすると、設定画面に戻ります。  
  <br> 
  <br> 
-
+ <br> 
 
 
 - - - - - - 
@@ -748,9 +756,37 @@ EverySenseのWebサイトが開きます。
  <br> 
 
 「お問い合わせ」をタップします。  
+![p96_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25883832/bae2fb38-3588-11e7-9c4b-aad97b502a19.jpg)  
+
+お問い合わせフォームが開きます。  
+![p97_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25883834/bd317432-3588-11e7-9ac6-602183183229.jpg)  
+赤の「＊」がついている項目は入力必須項目です。  
+
+下に画面が続きます。下にスクロールします。  
+![p98_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25883837/bf899f8e-3588-11e7-8e3b-2bffa1cdd8ce.jpg)  
+「お問い合わせ理由」をプルダウンメニューから選択し、［送信］ボタンをタップして、お問い合わせメール送信となります。  
+
+※「お問い合わせ理由」プルダウンメニューを開いたときのイメージ画像です  
+![p99_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25883841/c26a7750-3588-11e7-8d7a-1eda12673e46.jpg)  
+メニューから該当するものを選択し、プルダウンメニュー画面右上の「完了」をタップしたら、選択完了です。  
+左上の「＜」をタップすると、設定画面に戻ります。  
  <br> 
  <br> 
  <br> 
+
+
+
+- - - - - - 
+# <a name="FAQ">FAQ
+「[設定](#sec3)」画面内の「FAQ」をタップすると、FAQページが開きます。  
+ <br> 
+
+「FAQ」をタップします。  
+![p100_faq1_80](https://cloud.githubusercontent.com/assets/21324210/25883844/c6b9fbf0-3588-11e7-9912-e2f3e8814ca2.jpg)  
+
+FAQページが開きます。  
+![p101_faq2_80](https://cloud.githubusercontent.com/assets/21324210/25883846/ca19b52e-3588-11e7-96fe-c0d897bcbf9e.jpg)  
+左上の「＜」をタップすると、設定画面に戻ります。  
  <br> 
  <br> 
  <br> 
@@ -758,4 +794,32 @@ EverySenseのWebサイトが開きます。
 
 
 
+- - - - - - 
+# <a name="voice">音声ガイダンス
+音声ガイダンスは、音声によってデータ送信時をお知らせする機能です。  
+データを送る時に音声ガイダンスが流れます。設定の変更はこちらから行えます。  
+ <br> 
+
+「[設定](#sec3)」画面内の「音声ガイダンス」をタップすると、音声ガイダンス設定画面が開きます。  
+
+### 1.「音声ガイダンス」をタップします。  
+![p102_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25883849/cf7ed828-3588-11e7-94c1-94dae3adabee.jpg)  
+ <br> 
+
+### 2.「音声ガイダンス設定」画面が開きます。  
+![p103_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25883851/d372cf16-3588-11e7-9d8e-228e95fa6888.jpg)  
+設定のデフォルトは「ON」です。  
+左上の「＜」をタップすると、設定画面に戻ります。  
+
+※マナーモード設定中でも、音声ガイダンス設定が「ON」の場合、音声が流れます。  
+※音声ガイダンス設定を「OFF」にすれば、マナーモード設定がOFFのときでも音声ガイダンスは流れません。  
+ <br> 
+
+### 3.音声ガイダンス設定をOFFにします。  
+スイッチを操作して、「OFF」にしました。  
+![p104_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25883852/d72de6cc-3588-11e7-8310-25a747e306b1.jpg)  
+左上の「＜」をタップするとき設定が保存され、設定画面に戻ります。  
+ <br> 
+ <br> 
+ <br> 
 
