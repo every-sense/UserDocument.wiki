@@ -194,7 +194,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 
 
-## <a name="sec3-detail">オーダーの詳細画面
+## <a name="sec2-detail">オーダーの詳細画面
 オーダーの詳細画面の説明をします。  
 ### 1.オーダー一覧で、詳細を見たいオーダーをタップします
 ![p07_3-1 _80](https://cloud.githubusercontent.com/assets/21324210/25468974/5d72bc56-2b54-11e7-9782-2c099264d87d.jpg)  
