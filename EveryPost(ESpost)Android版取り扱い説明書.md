@@ -226,28 +226,30 @@ ________
 
 
 ## <a name="sec2-detail">オーダーの詳細
-[オーダー一覧](#sec2-list)から、詳細を開きたいオーダーをタップします。  
+オーダーの詳細画面の説明をします。  
+### 1.[オーダー一覧](#sec2-list)で、詳細を見たいオーダーをタップします。  
 （ここの例では、「テスト-稼働」をタップします。）  
 ![p008_ pt 1_80](https://cloud.githubusercontent.com/assets/21324210/26043360/80378970-3977-11e7-8f68-a73ab82f1d7a.jpg)  
  <br> 
 
-タップしたオーダーの詳細画面が開きました。  
-（前画面に戻る操作は、Androidの機種によって異なります。お使いの機種の操作方法をご確認ください。）  
+### 2.タップしたオーダーの詳細画面が開きました。  
+下に画面が続きます。フリックで下にスクロールします。  
+前画面に戻る操作は、Androidの機種によって異なります。お使いの機種の操作方法をご確認ください。  
  <br> 
 
-オーダー詳細画面の説明です。  
-#### (A)ポイントなしのオーダーの場合
+### オーダー詳細画面の項目説明
+#### (A)ポイント付与なしのオーダーの場合
 ![p009_ pt 2_80](https://cloud.githubusercontent.com/assets/21324210/26043363/829f2218-3977-11e7-97da-538c6dfb0725.jpg)  
 ![p010_ pt 3_80](https://cloud.githubusercontent.com/assets/21324210/26043366/8683ce1a-3977-11e7-8009-5d09e019064b.jpg)  
 ![p011_ pt 4_80](https://cloud.githubusercontent.com/assets/21324210/26043367/8897b702-3977-11e7-8bb5-00d2378421e6.jpg)  
 ![p012_ pt 5_80](https://cloud.githubusercontent.com/assets/21324210/26043378/913b328a-3977-11e7-831e-c3eeb32ee52d.jpg)  
  <br> 
 
-#### (B)ポイントありのオーダーの場合
-** ≪レストランオーナーが審査前のとき≫**  
+#### (B)ポイント付与ありのオーダーの場合
+**〔レストランオーナーが審査前のとき（このオーダーを未使用のとき）〕**  
 ![p013_ pt _80](https://cloud.githubusercontent.com/assets/21324210/26043381/950217bc-3977-11e7-9ec5-450f41363f0d.jpg)  
 
-** ≪レストランオーナーが審査して採用されたオーダーのとき≫**  
+**〔レストランオーナーが審査して採用されたオーダーのとき〕**  
 ![p014_ pt 2 _80](https://cloud.githubusercontent.com/assets/21324210/26043384/998f5448-3977-11e7-8bda-7838bc2a8a04.jpg)  
 ![p015_ pt 3 _80](https://cloud.githubusercontent.com/assets/21324210/26043386/9de7219c-3977-11e7-8468-d66bdacbdf9c.jpg)  
 ![p016_ pt 4 _80](https://cloud.githubusercontent.com/assets/21324210/26043388/a0df591e-3977-11e7-9513-fe5deea5b40b.jpg)  
