@@ -239,14 +239,17 @@ ________
  <br> 
 
 ### オーダー詳細画面の項目説明
-#### (A)ポイント付与なしのオーダーの場合
+※用語については「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を併せてご参照ください。  
+ <br> 
+
+#### （A）ポイント付与なしのオーダーの場合
 ![p009_ pt 2_80](https://cloud.githubusercontent.com/assets/21324210/26043363/829f2218-3977-11e7-97da-538c6dfb0725.jpg)  
 ![p010_ pt 3_80](https://cloud.githubusercontent.com/assets/21324210/26043366/8683ce1a-3977-11e7-8009-5d09e019064b.jpg)  
 ![p011_ pt 4_80](https://cloud.githubusercontent.com/assets/21324210/26043367/8897b702-3977-11e7-8bb5-00d2378421e6.jpg)  
 ![p012_ pt 5_80](https://cloud.githubusercontent.com/assets/21324210/26043378/913b328a-3977-11e7-831e-c3eeb32ee52d.jpg)  
  <br> 
 
-#### (B)ポイント付与ありのオーダーの場合
+#### （B）ポイント付与ありのオーダーの場合
 **〔レストランオーナーが審査前のとき（このオーダーを未使用のとき）〕**  
 ![p013_ pt _80](https://cloud.githubusercontent.com/assets/21324210/26043381/950217bc-3977-11e7-9ec5-450f41363f0d.jpg)  
 
