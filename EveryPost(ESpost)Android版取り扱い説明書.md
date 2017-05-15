@@ -212,8 +212,31 @@ ________
  <br> 
 
 
-
 ## <a name="sec2-update">オーダー一覧の更新
+[オーダー一覧](#sec2-list)で、画面を下にスワイプします。  
+![p006_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26042936/56cc9cf4-3974-11e7-941a-88f202c9f5cb.jpg)  
+ <br> 
+
+画面が更新されました。  
+新しいオーダーが届いていた場合、表示されます。  
+![p007_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26042939/58ff0d0e-3974-11e7-93a3-e6a1dfadde94.jpg)  
+ <br> 
+ <br> 
+ <br> 
+
+
+## <a name="sec2-detail">オーダーの詳細
+[オーダー一覧](#sec2-list)から、詳細を開きたいオーダーをタップします。  
+（ここの例では、「テスト-稼働」をタップします。）  
+ <br> 
+
+
+
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+
 
 
 
