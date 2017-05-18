@@ -638,10 +638,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 - - - - - - 
 # <a name="point">ポイント
 画面下の「ポイント」をタップすると、ポイントに関する情報を参照できます。  
+### 1.「ポイント」をタップする
 ![p79_ 1_80](https://cloud.githubusercontent.com/assets/21324210/25839311/1dd74bca-34d2-11e7-92f7-a06760ec94f6.jpg)  
  <br> 
 
-### 1.「ポイント」画面が開きました
+### 2.「ポイント」画面が開きました
 ![p80_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25839316/20831b38-34d2-11e7-9cf1-6f95ab9efe56.jpg)  
 下に画面が続きます。スクロールします。  
  <br> 
@@ -651,12 +652,13 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 「ポイント利用履歴」タブをタップします。  
  <br> 
 
+### 3.ポイント利用画面を開く
+タブを切り替えました。  
 「ポイント利用履歴」タブが開きました。  
 ![p82_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25839326/26beb5e8-34d2-11e7-9126-d8c33e459b3c.jpg)  
 ポイントを利用する場合は、［ポイント利用］ボタンをタップします。  
  <br> 
 
-### 2.ポイントを利用する
 ［ポイント利用］ボタンをタップして、「ポイント利用」画面が開きました。  
 ![p83_ 5_80](https://cloud.githubusercontent.com/assets/21324210/25839330/29b6bd0e-34d2-11e7-9fb5-b17a3cbdfb69.jpg)  
 下に画面が続きます。スクロールします。  
@@ -667,6 +669,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 下に画面が続きます。スクロールします。  
  <br> 
 
+### 4.PointExchangeへポイントを移行する
 ［PointExchangeへポイントを移行する］ボタンをタップします。  
 ![p85_ 7_80](https://cloud.githubusercontent.com/assets/21324210/25839343/34786d3c-34d2-11e7-9419-ab918dec58b7.jpg)  
  <br> 
@@ -678,8 +681,9 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 下に画面が続きます。スクロールします。  
  <br> 
 
+### 5.ポイント移行申請を行う
 「PointExchangeID」と「移行ポイント数」を入力して、［ポイント移行申請］ボタンをタップしてください。  
-![p87_ 9_80](https://cloud.githubusercontent.com/assets/21324210/25839352/3c431a30-34d2-11e7-9fa9-a51c10202d44.jpg)  
+![p87_ 9_80](https://cloud.githubusercontent.com/assets/21324210/26182652/8b97ed0c-3bb4-11e7-81f2-30a95001484e.jpg)  
 ※PointExchangeIDをご自身で事前にご用意ください。  
 ※ PointExchangeIDを間違って入力した場合、そのIDが存在したときはその口座にポイントが移行されます。十分ご注意ください。  
 ※移行申請後のキャンセルはできません。ご注意ください。  
