@@ -17,7 +17,7 @@
     * [オーダーの稼働](#sec2-work)
     * [オーダーの削除](#sec2-delete)
     * [シェアードシークレットについて](#sec2-shared)
-* 設定
+* [設定](#sec3)
     * [デバイス設定](#sec3-device)
     * [アカウント設定](#sec3-account)
     * [通知設定](#sec3-notification)
