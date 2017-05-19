@@ -551,15 +551,16 @@ ________
 # <a name="sec3">設定
 画面左上のバーガーメニューを開くと、メニュー画面が開きます。  
 「設定」をタップすると設定画面が開きます。  
-種々の設定はこちらからできます。  
 ![p057_ _80](https://cloud.githubusercontent.com/assets/21324210/26235725/cb223c36-3ca7-11e7-9cb5-5744715aea3e.jpg)  
+種々の設定はこちらからできます。  
 ![p058_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26238197/ff2a18a4-3cb2-11e7-93c4-7313ccfc79fa.jpg)  
  <br> 
 
-### <a name="sec3-device">1.デバイス設定をタップする
-「[設定](#sec3)」画面の「デバイス設定」をタップすると、デバイス設定画面が開きます。  
+### <a name="sec3-device">1.「デバイス」をタップする
+「[設定](#sec3)」画面の「デバイス」をタップすると、デバイス設定画面が開きます。  
 デバイスの設定を行えます。  
 ![p058_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26235731/d2fd832a-3ca7-11e7-949e-1092d59848cd.jpg)  
+「デバイス」をタップします。  
  <br> 
 
 ### 2.デバイス設定画面
@@ -570,7 +571,7 @@ ________
  <br> 
 
 センサーの設定・変更を行います。  
-各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信を「ON/OFF」します。（OFFしたセンサーの情報は送信しません。）  
+各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信をON/OFFします。（OFFしたセンサーの情報は送信しません。）  
 ![p060_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26235739/d7f314da-3ca7-11e7-80da-bfe2714cb21c.jpg)  
 下に続きます。  
 ![p062_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26238211/14d446fc-3cb3-11e7-9b9b-76f5b6c3664e.jpg)  
