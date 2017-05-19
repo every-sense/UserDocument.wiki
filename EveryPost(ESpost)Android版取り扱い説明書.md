@@ -568,7 +568,6 @@ ________
 センサーごとに、データ送信を停止する設定などができます。  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
 ![p059_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26235736/d5840a24-3ca7-11e7-96b6-bcaa69a9388d.jpg)  
- <br> 
 
 センサーの設定・変更を行います。  
 各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信をON/OFFします。（OFFしたセンサーの情報は送信しません。）  
