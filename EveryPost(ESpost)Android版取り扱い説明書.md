@@ -553,6 +553,7 @@ ________
 「設定」をタップすると設定画面が開きます。  
 種々の設定はこちらからできます。  
 ![p057_ _80](https://cloud.githubusercontent.com/assets/21324210/26235725/cb223c36-3ca7-11e7-9cb5-5744715aea3e.jpg)  
+![p058_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26238197/ff2a18a4-3cb2-11e7-93c4-7313ccfc79fa.jpg)  
  <br> 
 
 ### <a name="sec3-device">1.デバイス設定をタップする
@@ -572,7 +573,7 @@ ________
 各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信を「ON/OFF」します。（OFFしたセンサーの情報は送信しません。）  
 ![p060_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26235739/d7f314da-3ca7-11e7-80da-bfe2714cb21c.jpg)  
 下に続きます。  
-![p061_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26235744/dd259fb8-3ca7-11e7-953b-ace3a84779ff.jpg)  
+![p062_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26238211/14d446fc-3cb3-11e7-9b9b-76f5b6c3664e.jpg)  
 ※［高度な設定］については、後述します。  
  <br> 
 
@@ -598,13 +599,11 @@ ________
 
 ここでは、「18」をタップします。  
 ![p064_ 7_70](https://cloud.githubusercontent.com/assets/21324210/26235760/eb4e998c-3ca7-11e7-8757-f11665e98e13.jpg)  
- <br> 
 
 「時間（hour）」選択後、「分（minute）」がアクティブになります。設定したい分（minute）の数字をタップします。  
 ここでは、「30」をタップします。  
 ![p065_ 8_70](https://cloud.githubusercontent.com/assets/21324210/26235768/f0327798-3ca7-11e7-8fc2-b48e5f4ea454.jpg)  
 「時」と「分」選択後、「決定」をタップします。  
- <br> 
 
 「時」と「分」選択完了後、「決定」をタップします。  
 ![p066_ 9_70](https://cloud.githubusercontent.com/assets/21324210/26235771/f4085144-3ca7-11e7-854c-ddeaf3aeecf1.jpg)  
@@ -637,5 +636,14 @@ ________
 
 
 
+
+
+
+________
+
+### UTc
+
+
+### JST
 
 
