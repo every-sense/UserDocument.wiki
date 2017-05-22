@@ -571,7 +571,7 @@ ________
 
 センサーの設定・変更を行います。  
 各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信をON/OFFします。（OFFしたセンサーの情報は送信しません。）  
-![p060_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26235739/d7f314da-3ca7-11e7-80da-bfe2714cb21c.jpg)  
+![p061_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26288693/5a0f53a8-3ed2-11e7-8b4f-a361183e3ddd.jpg)  
 下に続きます。  
 ![p062_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26238211/14d446fc-3cb3-11e7-9b9b-76f5b6c3664e.jpg)  
 ※［高度な設定］については、後述します。  
@@ -613,7 +613,7 @@ ________
 
 ### 6.センサー個別設定画面（続き）  
 データ送信の「停止時刻設定」を行いました。  
-![p067_ 10_80](https://cloud.githubusercontent.com/assets/21324210/26235774/f9485668-3ca7-11e7-87ed-267e6e3c3f71.jpg)  
+![p068_ 10_80](https://cloud.githubusercontent.com/assets/21324210/26288695/60a7ef86-3ed2-11e7-9329-31a90f4b8729.jpg)  
 ここの例では、「位置」センサーのデータ送信を、18:00～07:00停止する設定となりました。  
 前画面に戻る操作で、設定の保存が行われます。これ以降のデータ送信に適用されます。  
 前画面に戻ります。  
