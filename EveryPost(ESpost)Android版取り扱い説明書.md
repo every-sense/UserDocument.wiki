@@ -707,10 +707,19 @@ ________
 オーダー自動承認設定のスイッチのデフォルトは「OFF」です。  
 ![p081_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26335579/da2e8a38-3fa7-11e7-94e3-53320cd09a7c.jpg)  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
+
+自動承認したい項目のスイッチを操作して、設定をONに変更します。  
+![p082_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26336393/297503ba-3fad-11e7-9bdc-42c76502c578.jpg)  
+設定変更が完了したら、［更新］をタップして、設定を更新（保存）します。  
  <br> 
  <br> 
  <br> 
 
+
+
+________
+
+# <a name="sec4">企業情報
 
  <br> 
  <br> 
