@@ -576,7 +576,7 @@ ________
 ![p061_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26288693/5a0f53a8-3ed2-11e7-8b4f-a361183e3ddd.jpg)  
 下に続きます。  
 ![p062_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26238211/14d446fc-3cb3-11e7-9b9b-76f5b6c3664e.jpg)  
-※［高度な設定］については、後述します。  
+※［高度な設定］については、[こちら](#sec3-advanced)をご参照ください。  
  <br> 
 
 ### 3.センサー個別画面
