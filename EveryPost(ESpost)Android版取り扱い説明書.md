@@ -817,11 +817,23 @@ EverySenseのWebサイトが開きます。
  <br> 
  <br> 
  <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
 
 
 
 ## プライバシーポリシー
 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
  <br> 
  <br> 
  <br> 
@@ -844,15 +856,12 @@ EverySenseのWebサイトが開きます。
 入力必須項目を全て入力して、［送信］をタップしてください。  
 ![p104_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26486120/c60b0a06-4234-11e7-8b23-91881c26b1e3.jpg)  
 ※質問内容には、状況や現象など、なるべく詳細にご記入ください。  
-（例：Webサイトなのかアプリなのか／使用OS、バージョン／事象が起きた日時や回数、など）
+（例：Webサイトなのかアプリなのか／使用OS、バージョン／事象が起きた日時や回数（頻度）、など）
  <br> 
  <br> 
  <br> 
 
 
-
-## <a name="FAQ">よくある質問
-[設定](#sec3)画面内の「よくある質問」をタップすると、FAQページが開きます。  
 
  <br> 
  <br> 
@@ -864,6 +873,9 @@ EverySenseのWebサイトが開きます。
 
 ________
 
+ <br> 
+ <br> 
+ <br> 
 
 
 
@@ -876,9 +888,15 @@ ________
 ### <a name="UTC">UTCとは
 UTC（協定世界時）= Universal Time, Coordinated。  
 世界各地の標準時を決めるときの基準となる「世界標準時」のこと。  
+ <br> 
+ <br> 
+ <br> 
 
 ### <a name="JST">JSTとは
 日本標準時のこと。日本時間。  
 UTC(協定世界時)より9時間進んだ時刻。  
 JST = Japan Standard Time。  
+ <br> 
+ <br> 
+ <br> 
 
