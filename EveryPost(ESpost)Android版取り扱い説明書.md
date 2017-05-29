@@ -889,7 +889,7 @@ EverySenseのWebサイトが開きます。
 「[設定]」(#sec3)画面内の一番下に、アプリのバージョンが表示されています。  
 
 「設定」画面を開き、一番下までスクロールします。  
-![p108_ _80](https://cloud.githubusercontent.com/assets/21324210/26534473/76ac8354-445f-11e7-92a2-982c5a6d764a.jpg)
+![p108_ _80](https://cloud.githubusercontent.com/assets/21324210/26534473/76ac8354-445f-11e7-92a2-982c5a6d764a.jpg)  
 バージョンが表示されています。  
  <br> 
  <br> 
