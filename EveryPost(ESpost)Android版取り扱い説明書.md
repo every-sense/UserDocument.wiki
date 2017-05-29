@@ -878,6 +878,9 @@ EverySenseのWebサイトが開きます。
 
 「よくある質問」をタップします。  
 ![p106_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26534058/5f422934-445b-11e7-8f9f-eccc97d4232f.jpg)  
+ <br> 
+
+FAQ画面が開きました。  
 ![p107_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26534059/60fa65a2-445b-11e7-8339-ccb19e0be2fe.jpg)  
  <br> 
  <br> 
