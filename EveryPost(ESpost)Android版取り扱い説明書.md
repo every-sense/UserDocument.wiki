@@ -26,13 +26,13 @@
     * [通知](#sec3-notification)
     * [オーダー自動承認](#sec3-auto-confirm)
     * [高度な設定](#sec3-advanced)
-* その他の機能（※準備中）
+* その他の機能
     * [企業情報](#corporate)
     * [利用規約](#TOS)
     * プライバシーポリシー（※準備中）
     * [お問い合わせ](#inquiry)
     * [よくある質問](#FAQ)
-    * バージョンの確認（※準備中）
+    * [バージョンの確認](#version)
 
 
 ________
@@ -881,27 +881,19 @@ EverySenseのWebサイトが開きます。
 ![p107_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26534059/60fa65a2-445b-11e7-8339-ccb19e0be2fe.jpg)  
  <br> 
  <br> 
-
-
-
-
-
- <br> 
- <br> 
  <br> 
 
 
 
+## <a name="version">バージョンの確認
+「[設定]」(#sec3)画面内の一番下に、アプリのバージョンが表示されています。  
 
-
-________
-
+「設定」画面を開き、一番下までスクロールします。  
+![p108_ _80](https://cloud.githubusercontent.com/assets/21324210/26534473/76ac8354-445f-11e7-92a2-982c5a6d764a.jpg)
+バージョンが表示されています。  
  <br> 
  <br> 
  <br> 
-
-
-
 
 
 
