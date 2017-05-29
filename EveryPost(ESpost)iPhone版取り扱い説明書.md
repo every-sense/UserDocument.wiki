@@ -454,7 +454,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
  <br> 
 
 同じように「終了」の時間も設定します。  
-※JST（日本標準時）での設定です
+※[JST](#JST)（日本標準時）での設定です
  <br> 
 
 ### 6.センサー個別設定画面（続き）
@@ -625,7 +625,7 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 下にスクロールします。  
 ![p77_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25832678/f2f0501c-34a6-11e7-84db-9098d94b4d03.jpg)  
 データ送信した日付や件数が棒グラフで表示されています。  
-※グラフの表示日付はUTCです  
+※グラフの表示日付は[UTC](#UTC)です  
 
 複数の稼働中のオーダーがあるので、横にスワイプします。  
 ![p78_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25832680/f54001b4-34a6-11e7-9098-5c27d94659ed.jpg)  
@@ -826,4 +826,37 @@ FAQページが開きます。
  <br> 
  <br> 
  <br> 
+ <br> 
+ <br> 
+ <br> 
+
+
+
+________
+
+ <br> 
+
+### <a name="UTC">UTCとは
+UTC（協定世界時）= Universal Time, Coordinated。  
+世界各地の標準時を決めるときの基準となる「世界標準時」のこと。  
+
+ <br> 
+
+### <a name="JST">JSTとは
+日本標準時のこと。日本時間。  
+UTC(協定世界時)より9時間進んだ時刻。  
+JST = Japan Standard Time。  
+
+ <br> 
+
+
+
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+ <br> 
+
+
+
 
