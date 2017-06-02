@@ -753,63 +753,63 @@ ________
 ## <a name="sec3-advanced">高度な設定
 ### 1.「高度な設定」をタップする
 「[設定](#sec3)」画面の「[デバイス](#sec3-device)」画面に入り、画面一番下の［高度な設定］をタップします。  
-![p083_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26392607/326679e0-40a2-11e7-9446-945b00ad0713.jpg)  
+![32_](https://cloud.githubusercontent.com/assets/21324210/26713574/51598178-47a8-11e7-84ab-6614b6be659f.JPG)  
  <br> 
 
 ### 2.高度な設定画面
 ファーム一覧が開きました。  
 ここではファームの新規登録・変更（更新）・削除、デバイスの新規登録・変更（更新）・削除が行えます。  
-![p084_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26392611/35efa528-40a2-11e7-9707-24db2f96f3e5.jpg)  
+![33_](https://cloud.githubusercontent.com/assets/21324210/26713578/54373296-47a8-11e7-89a5-82ebef37e523.JPG)  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
 
-![p085_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26392613/382f34fc-40a2-11e7-9f71-071f7114f59e.jpg)  
+![34_](https://cloud.githubusercontent.com/assets/21324210/26713581/5774db70-47a8-11e7-8d83-6cdec9b4316a.jpg)  
 ※現在「優先順位変更」はEveryPostアプリでは対応していません。優先順位の変更は、PCからサービスサイトにログインして行ってください。  
  <br> 
 
 ### 3.ファーム情報変更
 「ファーム一覧」画面でファーム名をタップすると、「ファーム情報変更」画面が開きます。  
 （ここの例ではファーム一覧で「SONY E5823 (ver.1)」をタップしました。）  
-![p086_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26392647/4cb8e9a4-40a2-11e7-8936-18c670c640e9.jpg)  
+![35_](https://cloud.githubusercontent.com/assets/21324210/26713587/5cb52cc0-47a8-11e7-865f-2df7480cdb9d.JPG)  
 ファーム名を変更したり、備考欄に記入・変更したり、このファーム内のセンサーを変更、追加、削除したりできます。  
 
-![p087_ 5_80](https://cloud.githubusercontent.com/assets/21324210/26392652/500287aa-40a2-11e7-8284-20f82918789f.jpg)  
+![36_ _](https://cloud.githubusercontent.com/assets/21324210/26713593/61aac99c-47a8-11e7-9904-a0e0d76334e9.JPG)  
 設定を変更後は［更新］ボタンをタップして内容を更新します。  
 このファームそのものを削除する場合は［削除］ボタンをタップしてファームを削除します。  
 
-![p088_ 6_80](https://cloud.githubusercontent.com/assets/21324210/26392659/5523cd8e-40a2-11e7-8c48-9e8da0d0c26f.jpg)  
+![37_ _](https://cloud.githubusercontent.com/assets/21324210/26713599/65aa3bc2-47a8-11e7-9393-50d534247a8f.jpg)  
 このファーム画面を抜ける（前の画面に戻る）場合は［戻る］ボタンをタップしてファーム一覧に戻ります。
  <br> 
 
 ### <a name="advanced-4">4.ファーム情報変更（続き）／センサー追加の場合
 このファームにセンサーを追加する場合は、センサー名の一番下の行にあるプルダウンメニューを開きます。  
-![p089_ 6_65](https://cloud.githubusercontent.com/assets/21324210/26392663/58546752-40a2-11e7-977a-6da16c5cb1d6.jpg)  
+![38__ 7_65](https://cloud.githubusercontent.com/assets/21324210/26713602/6884fe40-47a8-11e7-9f92-1a1669da54cd.JPG)  
 
 追加したいセンサーを持つ[デバイス](#Device)を選択します。  
 選択後、自動でウィンドウが閉じられ、「ファーム情報変更」画面に戻ります。  
-![p090_ 7_65](https://cloud.githubusercontent.com/assets/21324210/26392666/5b576698-40a2-11e7-9637-921676c8ddf2.jpg)  
+![39_ 8_65](https://cloud.githubusercontent.com/assets/21324210/26713609/6dfe7090-47a8-11e7-8f65-e34c4732ba0e.JPG)  
 
 横スクロールします。  
 上記で選択したファームが持つセンサーが次のプルダウンメニューに表示されます。  
 タップしてメニューを開きます。  
-![p091_ 8_65](https://cloud.githubusercontent.com/assets/21324210/26392672/607a8ede-40a2-11e7-83e6-873f80acee52.jpg)  
+![40_ _65](https://cloud.githubusercontent.com/assets/21324210/26713612/7184b76a-47a8-11e7-8ebf-29184d47ba5f.JPG)  
 
 追加したいセンサーを選択します。  
 選択後、自動でウィンドウが閉じられ、「ファーム情報変更」画面に戻ります。  
-![p092_ 9_65](https://cloud.githubusercontent.com/assets/21324210/26392675/64da62ba-40a2-11e7-8044-e1075d54ed58.jpg)  
+![41_ _65](https://cloud.githubusercontent.com/assets/21324210/26713616/760212ba-47a8-11e7-967c-66be7c4c441c.JPG)  
 
 ［追加］ボタンをタップすると、このファームに
 選択したファームのセンサーが追加されます。  
 複数センサーを追加の場合はこれを繰り返します。  
-![p093_ 10_65](https://cloud.githubusercontent.com/assets/21324210/26392680/6967f13a-40a2-11e7-9b48-59b9b0f057e9.jpg)  
+![42_ _65](https://cloud.githubusercontent.com/assets/21324210/26713620/7b5573e2-47a8-11e7-9aa8-04ecab544e98.JPG)  
 最後に［更新］ボタンをタップして、ファーム情報を更新します。  
 
 ### 5.ファーム情報変更（続き）／ファーム新規登録の場合
 ［新規登録］ボタンをタップします。  
-![p094_ 11_65](https://cloud.githubusercontent.com/assets/21324210/26392684/6d3ff56e-40a2-11e7-892f-f7e702697424.jpg)  
+![43_ _65](https://cloud.githubusercontent.com/assets/21324210/26713624/80b62930-47a8-11e7-9f36-8ae929a0b5a8.jpg)  
 
 「ファーム情報登録」画面が開きました。  
 ファーム名、備考欄を記入後は、その他の操作は[手順4](#advanced-4)と同じです。  
-![p095_ 12_65](https://cloud.githubusercontent.com/assets/21324210/26392693/70e65e7e-40a2-11e7-8410-eac8e21776f5.jpg)  
+![44_ _65](https://cloud.githubusercontent.com/assets/21324210/26713627/84692e60-47a8-11e7-9004-efdbde7a42ab.JPG)  
  <br> 
  <br> 
  <br> 
