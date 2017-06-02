@@ -912,7 +912,7 @@ ________
 「[設定](#sec3)」画面内の「よくある質問」をタップするとFAQ画面が開きます。  
 
 「よくある質問」をタップします。  
-![p106_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26534058/5f422934-445b-11e7-8f9f-eccc97d4232f.jpg)  
+![55_](https://cloud.githubusercontent.com/assets/21324210/26714038/7a8b86e8-47aa-11e7-88f5-316b86525f84.JPG)  
  <br> 
 
 FAQ画面が開きました。  
@@ -928,7 +928,7 @@ ________
 「[設定](#sec3)」画面内の一番下に、アプリのバージョンが表示されています。  
 
 「設定」画面を開き、一番下までスクロールします。  
-![p108_ _80](https://cloud.githubusercontent.com/assets/21324210/26534473/76ac8354-445f-11e7-92a2-982c5a6d764a.jpg)  
+![57_](https://cloud.githubusercontent.com/assets/21324210/26714040/7f13c7c0-47aa-11e7-8f86-3c1722f76322.JPG)  
 バージョンが表示されています。  
  <br> 
  <br> 
