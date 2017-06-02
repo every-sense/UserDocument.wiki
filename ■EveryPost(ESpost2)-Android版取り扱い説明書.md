@@ -25,6 +25,7 @@
     * [アカウント](#sec3-account)
     * [通知](#sec3-notification)
     * [オーダー自動承認](#sec3-auto-confirm)
+    * [音声ガイダンス](#sec3-voice)
     * [高度な設定](#sec3-advanced)
 * その他の機能
     * [企業情報](#corporate)
@@ -690,28 +691,30 @@ ________
 ### 1.「アカウント」をタップする
 「[設定](#sec3)」画面の「アカウント」をタップすると、アカウント設定画面が開きます。  
 アカウント設定が行えます。  
-![p076_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26335549/c30ab8fe-3fa7-11e7-82ec-2cf0706db8f4.jpg)  
-
+![24_](https://cloud.githubusercontent.com/assets/21324210/26713150/118b2e4a-47a6-11e7-9795-ef2d7811b741.JPG)  
 アカウントの設定変更はこちらから行えます。  
-![p077_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26335554/c7bf416c-3fa7-11e7-8978-07f8bf258050.jpg)  
+
+![25_](https://cloud.githubusercontent.com/assets/21324210/26713157/143daf78-47a6-11e7-9019-a68e9227db21.JPG)  
 ［更新］をタップして、変更内容を保存します。  
  <br> 
+
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
  <br> 
  <br> 
  <br> 
 
 
+
 ## <a name="sec3-notification">通知
 ### 1.「通知」をタップする
 「[設定](#sec3)」画面の「通知」をタップすると、通知設定画面が開きます。  
 通知に関する設定の変更が行えます。  
-![p078_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26335555/cb6390e8-3fa7-11e7-9bd2-b7a3e8454338.jpg)  
+![26_](https://cloud.githubusercontent.com/assets/21324210/26713160/1adba4d4-47a6-11e7-803a-67fe9891c154.JPG)  
 
 ### 2.通知設定画面
 通知設定画面が開きました。  
 通知設定のスイッチのデフォルトは「ON」です。  
-![p079_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26335558/ce77b14c-3fa7-11e7-946d-e203184cb89b.jpg)  
+![27_](https://cloud.githubusercontent.com/assets/21324210/26713172/2664194e-47a6-11e7-86f5-3cb01e46030f.JPG)  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
  <br> 
  <br> 
@@ -722,17 +725,25 @@ ________
 ### 1.「オーダー自動承認」をタップする
 「[設定](#sec3)」画面の「オーダー自動承認」をタップすると、オーダー自動承認設定画面が開きます。  
 自動承認に関する設定の変更が行えます。  
-![p080_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26335574/d4fbf2e4-3fa7-11e7-8312-dfa54ace8e59.jpg)  
+![28_](https://cloud.githubusercontent.com/assets/21324210/26713177/296a6882-47a6-11e7-9c38-32413d5f2112.JPG)  
 
 ### 2.オーダー自動承認設定画面
 オーダー自動承認設定画面が開きました。  
 オーダー自動承認設定のスイッチのデフォルトは「OFF」です。  
-![p081_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26335579/da2e8a38-3fa7-11e7-94e3-53320cd09a7c.jpg)  
+![29_](https://cloud.githubusercontent.com/assets/21324210/26713182/2e684a5c-47a6-11e7-8c2f-74133625def6.JPG)  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
 
 自動承認したい項目のスイッチを操作して、設定をONに変更します。  
-![p082_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26336393/297503ba-3fad-11e7-9bdc-42c76502c578.jpg)  
+![30_](https://cloud.githubusercontent.com/assets/21324210/26713188/3524a7be-47a6-11e7-8ffd-5c60668262c3.JPG)  
 設定変更が完了したら、［更新］をタップして、設定を更新（保存）します。  
+ <br> 
+ <br> 
+ <br> 
+
+
+## <a name="sec3-voice">音声ガイダンス
+「[設定](#sec3)」画面内の「設定」画面内の「データを送るときにセンサーメッセージを出します」のチェックボックスをONにすると、データ送信時に音声ガイダンスが流れます。  
+![31_](https://cloud.githubusercontent.com/assets/21324210/26713190/399d23de-47a6-11e7-8cab-bf98e8da3645.JPG)  
  <br> 
  <br> 
  <br> 
