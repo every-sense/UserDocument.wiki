@@ -552,30 +552,35 @@ ________
 # <a name="sec3">設定
 画面左上のバーガーメニューを開くと、メニュー画面が開きます。  
 「設定」をタップすると設定画面が開きます。  
-![p057_ _80](https://cloud.githubusercontent.com/assets/21324210/26235725/cb223c36-3ca7-11e7-9cb5-5744715aea3e.jpg)  
+![1](https://cloud.githubusercontent.com/assets/21324210/26711759/a2abe990-479d-11e7-8022-c3b1e27bd131.JPG)  
+
+設定画面が開きました。  
+![2](https://cloud.githubusercontent.com/assets/21324210/26711762/a5704928-479d-11e7-8f34-d38a1194667a.JPG)  
 種々の設定はこちらからできます。  
-![p058_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26238197/ff2a18a4-3cb2-11e7-93c4-7313ccfc79fa.jpg)  
  <br> 
+
+
+
 
 ## <a name="sec3-device">デバイス
 ### 1.「[デバイス](#Device)」をタップする
 「[設定](#sec3)」画面の「[デバイス](#Device)」をタップすると、デバイス設定画面が開きます。  
 デバイスの設定を行えます。  
-![p058_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26235731/d2fd832a-3ca7-11e7-949e-1092d59848cd.jpg)  
 「デバイス」をタップします。  
+![3_](https://cloud.githubusercontent.com/assets/21324210/26711878/5fe90d6c-479e-11e7-91f4-4dddc4257c3b.JPG)  
  <br> 
 
 ### 2.デバイス設定画面
 デバイス設定画面が開きました。  
 センサーごとに、データ送信を停止する設定などができます。  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
-![p059_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26235736/d5840a24-3ca7-11e7-96b6-bcaa69a9388d.jpg)  
+![4_](https://cloud.githubusercontent.com/assets/21324210/26711879/62d5ed2e-479e-11e7-9079-bdadd2476557.JPG)  
 
 センサーの設定・変更を行います。  
 各センサーのスイッチを「ON/OFF」して、そのセンサーの情報送信をON/OFFします。（OFFしたセンサーの情報は送信しません。）  
-![p061_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26288693/5a0f53a8-3ed2-11e7-8b4f-a361183e3ddd.jpg)  
+![5_](https://cloud.githubusercontent.com/assets/21324210/26711882/66b02446-479e-11e7-81a1-0cf0227bbd64.JPG)  
 下に続きます。  
-![p062_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26238211/14d446fc-3cb3-11e7-9b9b-76f5b6c3664e.jpg)  
+![6_](https://cloud.githubusercontent.com/assets/21324210/26711885/6b54db22-479e-11e7-982f-d3a88684694e.JPG)  
 ※［高度な設定］については、[こちら](#sec3-advanced)をご参照ください。  
  <br> 
 
@@ -584,12 +589,12 @@ ________
 
 設定を行いたいセンサー名をタップします。  
 （ここの例では「位置」をタップします。）  
-![p062_ 5_80](https://cloud.githubusercontent.com/assets/21324210/26235746/e0bca784-3ca7-11e7-9e3d-0a38809e6625.jpg)  
+![7_](https://cloud.githubusercontent.com/assets/21324210/26711888/706b96b4-479e-11e7-8269-5c26177511b2.JPG)  
  <br> 
 
 ### 4.（続き）
 位置センサーの個別設定画面です。  
-![p063_ 6_80](https://cloud.githubusercontent.com/assets/21324210/26235751/e3f9fab4-3ca7-11e7-87bd-b7268e9c3627.jpg)  
+![8_](https://cloud.githubusercontent.com/assets/21324210/26711891/741d154e-479e-11e7-845d-2ba7e7156e24.JPG)  
 「停止時刻設定」で、毎日決まった時間に、データ送信を停止します。 （センサーデータを送信を停止する時刻の開始・終了を設定することで、その時刻のセンサーデータ送信をストップします）  
 ここでは、「位置」センサーのデータ送信を、18:30～07:00停止する設定を例に記述します。  
 「未設定」をタップします。  
@@ -600,22 +605,20 @@ ________
 24時間表示から、設定したい時間（hour）の数字をタップします。  
 
 ここでは、「18」をタップします。  
-![p064_ 7_70](https://cloud.githubusercontent.com/assets/21324210/26235760/eb4e998c-3ca7-11e7-8757-f11665e98e13.jpg)  
-
+![9_70](https://cloud.githubusercontent.com/assets/21324210/26711894/777d8e12-479e-11e7-9c42-089546de051d.JPG)  
 「時間（hour）」選択後、「分（minute）」がアクティブになります。設定したい分（minute）の数字をタップします。  
 ここでは、「30」をタップします。  
-![p065_ 8_70](https://cloud.githubusercontent.com/assets/21324210/26235768/f0327798-3ca7-11e7-8fc2-b48e5f4ea454.jpg)  
-「時」と「分」選択後、「決定」をタップします。  
+![10_70](https://cloud.githubusercontent.com/assets/21324210/26711897/7bef19ca-479e-11e7-93de-4b65e724670d.JPG)  
 
 「時」と「分」選択完了後、「決定」をタップします。  
-![p066_ 9_70](https://cloud.githubusercontent.com/assets/21324210/26235771/f4085144-3ca7-11e7-854c-ddeaf3aeecf1.jpg)  
+![11_70](https://cloud.githubusercontent.com/assets/21324210/26711899/7f281790-479e-11e7-8efe-f39dd730dcab.JPG)  
 同じように「終了」の時刻も設定します。  
 ※[JST](#JST)（日本標準時）での設定です  
  <br> 
 
 ### 6.センサー個別設定画面（続き）  
 データ送信の「停止時刻設定」を行いました。  
-![p068_ 10_80](https://cloud.githubusercontent.com/assets/21324210/26288695/60a7ef86-3ed2-11e7-9329-31a90f4b8729.jpg)  
+![12](https://cloud.githubusercontent.com/assets/21324210/26711901/8191f190-479e-11e7-903b-ec3fbb5b8b29.JPG)  
 ここの例では、「位置」センサーのデータ送信を、18:00～07:00停止する設定となりました。  
 前画面に戻る操作で、設定の保存が行われます。これ以降のデータ送信に適用されます。  
 前画面に戻ります。  
