@@ -823,7 +823,7 @@ ________
 「[設定](#sec3)」画面内の「企業情報」をタップすると、EverySenseのWebサイトが開きます。  
 
 「企業情報」をタップします。  
-![p096_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26481820/85cb8eae-421e-11e7-82bc-f908adc356b8.jpg)  
+![45_](https://cloud.githubusercontent.com/assets/21324210/26713884/bda77b04-47a9-11e7-942f-48972b932f23.JPG)  
 
 EverySenseのWebサイトが開きます。  
 ![p097_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26481824/8821431a-421e-11e7-87fb-5eac45653b05.jpg)  
@@ -840,7 +840,7 @@ ________
 「[設定](#sec3)」画面内の「利用規約」をタップすると、利用規約ページが開きます。  
 
 「利用規約」をタップします。  
-![p098_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26482324/d395a018-4221-11e7-9096-cdd75a4d9592.jpg)  
+![47_](https://cloud.githubusercontent.com/assets/21324210/26713887/c1684372-47a9-11e7-9fcb-d227a53ff2d0.JPG)  
 
 利用規約ページが開きます。  
 ![p099_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26482326/d637b04a-4221-11e7-8f7b-ad32e6f968ff.jpg)  
@@ -879,7 +879,7 @@ ________
 「[設定](#sec3)」画面内の「お問い合わせ」をタップするとお問い合わせフォームが開きます。  
 
 「お問い合わせ」をタップします。  
-![p102_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26486112/c0ab8cca-4234-11e7-831b-9f464440963e.jpg)  
+![51_](https://cloud.githubusercontent.com/assets/21324210/26713893/c9e9a6e4-47a9-11e7-9ca7-f9a58f6c35be.JPG)  
  <br> 
 
 お問い合わせフォームが開きます。  
