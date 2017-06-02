@@ -632,38 +632,54 @@ ________
 ### 1.「オーナー」をタップする
 「[設定](#sec3)」画面の「オーナー」をタップすると、オーナー情報設定画面が開きます。  
 オーナー情報設定が行えます。  
-![p069_ 1_80](https://cloud.githubusercontent.com/assets/21324210/26296443/b455641a-3f09-11e7-96e2-9fb32ce0f44c.jpg)  
+![13_](https://cloud.githubusercontent.com/assets/21324210/26712434/d21adbce-47a1-11e7-8063-7d983effecd0.JPG)  
+ <br> 
+
+**※「ログイン画面」が表示されるとき**  
+オーナーページにアクセスする期間が空くと、ログイン画面が表示される場合があります。  
+その場合はログインしてください。  
+![14_ _80](https://cloud.githubusercontent.com/assets/21324210/26712438/d502ce64-47a1-11e7-955f-edaccd7ab556.JPG)  
  <br> 
 
 ### 2.オーナー設定画面
 オーナー情報設定画面が開きました。  
 アカウント登録時の設定の変更や更新などができます。  
 ※各用語については、「[ファームオーナー関連用語](https://github.com/every-sense/UserDocument/wiki/%E3%83%95%E3%82%A1%E3%83%BC%E3%83%A0%E3%82%AA%E3%83%BC%E3%83%8A%E3%83%BC%E9%96%A2%E9%80%A3%E7%94%A8%E8%AA%9E)」を合わせてご参照ください。  
-![p070_ 2_80](https://cloud.githubusercontent.com/assets/21324210/26296448/b6cd63c8-3f09-11e7-871d-c4f6d4b33fb9.jpg)  
-![p071_ 3_80](https://cloud.githubusercontent.com/assets/21324210/26296450/b95147a4-3f09-11e7-83b1-484e389736ee.jpg)  
+![15_](https://cloud.githubusercontent.com/assets/21324210/26712441/db65d15c-47a1-11e7-9448-ce0ef32b242e.JPG)  
+下に続きます。  
+![16_](https://cloud.githubusercontent.com/assets/21324210/26712442/de937050-47a1-11e7-8b8e-f83396af650d.JPG)  
+下に続きます。  
+![17_](https://cloud.githubusercontent.com/assets/21324210/26712446/e1103854-47a1-11e7-88bc-7fcc71a622c1.JPG)  
+下に続きます。  
+
+![18_](https://cloud.githubusercontent.com/assets/21324210/26712449/e59bbc2c-47a1-11e7-9952-23f749704e15.JPG)  
 「表示名」、「性別」、「生年月日」、「職業」、郵便番号」、「都道府県」、「市区町村」、「住所1」、「住所2」は、公開するかしないかを設定できます。  
 スイッチをOFFにすると、公開されません。  
 
-下に続きます。  
-![p072_ 4_80](https://cloud.githubusercontent.com/assets/21324210/26296453/bbb48d3a-3f09-11e7-9f10-7a593ed0f12c.jpg)  
-![p073_ 5_80](https://cloud.githubusercontent.com/assets/21324210/26296456/be089946-3f09-11e7-8066-35a82d3314b2.jpg)  
+![19_](https://cloud.githubusercontent.com/assets/21324210/26712453/e9530488-47a1-11e7-8a5d-acb0c835ce65.JPG)  
 ・「公開／非公開」スイッチがある項目のうち、「表示名」，「郵便番号」，「住所2」以外の項目は、[レストランオーナー](#RO)がレシピを作成時の検索のキーとなります。  
 例えば、性別=男性を設定し「非公開」設定とした場合、レストランオーナーが「男性」の情報が欲しいレシピを作成したときにそのレシピの検索対象から外れます（非公開のため、検索に掛からなくなります）。  
 性別未設定の場合も、レストランオーナーが性別を指定しての情報が欲しいレシピを作成したときの対象から外れます。  
+
+![20_](https://cloud.githubusercontent.com/assets/21324210/26712457/ecd765cc-47a1-11e7-9c91-40c490cfdd08.JPG)  
 ・キーワードは複数設定できます。キーワードとキーワードの間はブランク、「,」のどちらでも可能です。  
  <br> 
+
+［更新する］をタップして、変更内容・設定を更新します。  
+![21_](https://cloud.githubusercontent.com/assets/21324210/26712463/f0b1c11a-47a1-11e7-8547-6aa57e915c51.jpg)  
+
 
 ### 3.キーワードについて
 キーワードは複数設定できます。キーワードとキーワードの間はブランク、「,」のどちらでも可能です。  
 キーワードを指定したときの、動きを見てみましょう。  
 
 このアカウントでは「#tester」というキーワードが設定されています。  
-![p074_ 6_80](https://cloud.githubusercontent.com/assets/21324210/26296460/c3e9a652-3f09-11e7-84fa-19a4098d7639.jpg)  
+![22_](https://cloud.githubusercontent.com/assets/21324210/26712471/f4f9f7a6-47a1-11e7-8706-327a4a8097c1.JPG)  
  <br> 
 
 [レストランオーナー](#RO)が、この「#tester」を検索のキーワードにした場合、このアカウントが対象として検索されます。  
 レストランオーナーのレスト作成画面での検索では、このようになります。  
-![p075_ 7_80](https://cloud.githubusercontent.com/assets/21324210/26296464/ca125894-3f09-11e7-8839-7bf345866eb8.jpg)  
+![23_](https://cloud.githubusercontent.com/assets/21324210/26712473/fa2b4bee-47a1-11e7-975c-aff4f26f35fd.JPG)  
 「#tester」のキーワード設定されているアカウント（もしくは対象[デバイス](#Device)）が2件ありました。  
  <br> 
  <br> 
