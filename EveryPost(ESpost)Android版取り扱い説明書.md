@@ -605,7 +605,7 @@ ________
 「時間（hour）」選択後、「分（minute）」がアクティブになります。設定したい分（minute）の数字をタップします。  
 ここでは、「30」をタップします。  
 ![p065_ 8_70](https://cloud.githubusercontent.com/assets/21324210/26235768/f0327798-3ca7-11e7-8fc2-b48e5f4ea454.jpg)  
-「時」と「分」選択後、「決定」をタップします。  
+ <br> 
 
 「時」と「分」選択完了後、「決定」をタップします。  
 ![p066_ 9_70](https://cloud.githubusercontent.com/assets/21324210/26235771/f4085144-3ca7-11e7-854c-ddeaf3aeecf1.jpg)  
