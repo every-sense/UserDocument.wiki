@@ -59,7 +59,7 @@ Playストアから「everysense」を検索し、「ESPost」を選択します
 ### 2. Androidのアクセス一覧がポップアップ表示されます
 表示内容を確認し、同意します。  
 インストールを開始します。  
-![2-ss20161005-155743_access](https://cloud.githubusercontent.com/assets/21324210/23053052/b5f4d916-f519-11e6-84a1-6dd02965ae59.png)  
+![60_ 2](https://user-images.githubusercontent.com/21324210/26867888-048ee04c-4ba2-11e7-99e6-d7dba4ada8f8.jpg)  
  <br> 
 
 ### 3. インストール中です
@@ -78,104 +78,107 @@ Playストアから「everysense」を検索し、「ESPost」を選択します
 
 ### <a name="sec1-boot">6. アプリが起動します
 アカンウト新規作成は［サインアップ］をタップします。  
-![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/23053067/c6733454-f519-11e6-9f59-a5bfc0689a77.png)  
+![64_](https://user-images.githubusercontent.com/21324210/26867894-095fd586-4ba2-11e7-97fd-c5bab284bdb0.jpg)  
  <br> 
 
 ### <a name="sec1-new-account">7. アカウント登録画面が開きます
-![7-ss20161005-155838_account1](https://cloud.githubusercontent.com/assets/21324210/19500967/c1c6d4e8-95dc-11e6-8639-8f5a6a9237ca.png)  
+![65_](https://user-images.githubusercontent.com/21324210/26867896-0c053344-4ba2-11e7-9d15-6704a3cd4395.jpg)  
  <br> 
 
 ### <a name="sec1-8">8. 必須項目を入力します
-![8-ss20161005-160022_account2](https://cloud.githubusercontent.com/assets/21324210/19501229/b5f702da-95de-11e6-86c8-30ae65a22c4f.png)  
+![66_](https://user-images.githubusercontent.com/21324210/26867905-0ed83a8a-4ba2-11e7-8295-ec401707bd3d.jpg)  
  <br> 
 
 ### 9. 「利用規約」に同意します
 「EverySense Server サービス利用規約」をよく読み、内容に同意する場合、「利用規約に同意する」のチェックボックスにチェックします。  
-![9a-SS20161005-160030_規約](https://cloud.githubusercontent.com/assets/21324210/22196262/afa8286c-e18f-11e6-994e-d7f3ec2f887e.png)　
-![9b-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/23053075/d4933dcc-f519-11e6-8f56-7d1ec519747b.png)  
+![67_](https://user-images.githubusercontent.com/21324210/26867911-116a916c-4ba2-11e7-977d-b7fd14fafd5b.jpg)  
  <br> 
 
+
 ### 10. ［登録］ボタンをタップします
-![10-ss20161005-160035_](https://cloud.githubusercontent.com/assets/21324210/23053077/d7233aba-f519-11e6-8f2d-ed9b9f03090b.png)  
+![68_](https://user-images.githubusercontent.com/21324210/26867918-155eecb4-4ba2-11e7-8953-6305da714600.jpg)  
  <br> 
 
 ### <a name="sec1-mail">11. アカウント登録の「メールアドレス」欄に記入したメールアドレス宛に登録確認メールが送信されます
 ”メールタイトル：アカウントの登録方法”  
-![ss20161005-160046_mailsent](https://cloud.githubusercontent.com/assets/21324210/19500987/def4ec62-95dc-11e6-9046-d447553f476f.png)  
+![69_ mail](https://user-images.githubusercontent.com/21324210/26867925-19789f98-4ba2-11e7-8a34-795def3ae6c0.jpg)  
  <br> 
 
 ### 12. 届いたメール内の「登録」Linkをタップします
-![12-ss20161005-160111_inmail](https://cloud.githubusercontent.com/assets/21324210/23053101/09e3f3f4-f51a-11e6-811f-cae8c941a222.png)  
+![70_ mail](https://user-images.githubusercontent.com/21324210/26867931-1db133cc-4ba2-11e7-861a-137f2945a18f.jpg)  
  <br> 
 
 ### 13. アカウントの登録が完了しました
 次に［情報登録］をタップします。  
-![13-ss20161005-160156_account](https://cloud.githubusercontent.com/assets/21324210/23054672/b33370ce-f524-11e6-96bd-1d1cd767aca4.png)  
+![71_](https://user-images.githubusercontent.com/21324210/26867937-21ac5948-4ba2-11e7-9edb-2ffa4c4fc47a.jpg)  
  <br> 
 
 ### <a name="sec1-owner">14. オーナー登録画面が開きます
-![ss20161005-160216_owner](https://cloud.githubusercontent.com/assets/21324210/19501320/791edc92-95df-11e6-9aed-075c4cb70471.png)  
+![72_](https://user-images.githubusercontent.com/21324210/26867943-25ec2fba-4ba2-11e7-9439-a29488fce591.jpg)  
  <br> 
 
 ### 15. 項目を入力していきます
-![ss20161005-160246_owner登録2](https://cloud.githubusercontent.com/assets/21324210/19501002/fc31cd9a-95dc-11e6-8edf-f6cf97ac3d00.png)  
+![73_](https://user-images.githubusercontent.com/21324210/26867949-294758a6-4ba2-11e7-9ba3-47f64c81a8c7.jpg)  
  <br> 
 
 ### 16. ※指定されたキーワード入力があれば、入力します
 ［登録する］をタップします。  
-![16-ss20161005-160531_owner3](https://cloud.githubusercontent.com/assets/21324210/23054704/d81daea4-f524-11e6-8422-7aec140c1428.png)  
+![74_](https://user-images.githubusercontent.com/21324210/26867953-2bbf02e6-4ba2-11e7-9daf-46694e6c4c83.jpg)  
  <br> 
 
 ### 17. 情報登録が完了しました
-![ss20161005-160540_regfinished小](https://cloud.githubusercontent.com/assets/21324210/19501456/d6f42646-95e0-11e6-99e3-7c065e0b1100.png)　
-![ss20161005-160553_はじめに1小](https://cloud.githubusercontent.com/assets/21324210/19501460/de3fea8e-95e0-11e6-85f5-f7b2130c4135.png)  
+![75_](https://user-images.githubusercontent.com/21324210/26867956-2f22daf2-4ba2-11e7-9c44-f0367eb20115.jpg)  
  <br> 
 
 ### <a name="sec1-login">18. アプリを再度開き、[No.8](#sec1-8)で入力したログイン名とパスワードでログインします
 アプリを開き［ログイン］をタップします。  
-![6-ss20161005-155828_signup](https://cloud.githubusercontent.com/assets/21324210/19500964/bd4b2234-95dc-11e6-900f-5ab0a6eb7a17.png)  
+![76_](https://user-images.githubusercontent.com/21324210/26867963-33238c32-4ba2-11e7-9233-3f8557a66d34.jpg)  
  <br> 
 
 ログイン画面が開きます。  
 [No.8](#sec1-8)で入力したユーザー名とパスワードを入力し、［ログイン］をタップします。  
-![18-ss20170217-141945](https://cloud.githubusercontent.com/assets/21324210/23054623/753c75ae-f524-11e6-890c-9408be3a8a13.png)　
-![18-ss20170217-142015_](https://cloud.githubusercontent.com/assets/21324210/23054624/78cf815c-f524-11e6-84b4-8b21158c0741.png)  
+![77_ 2](https://user-images.githubusercontent.com/21324210/26867970-399f41fa-4ba2-11e7-8922-341c13307069.jpg)  
  <br> 
 
 ### <a name="sec1-19">19. オーダー一覧が開きました
-![ss20161006-131126_order一覧](https://cloud.githubusercontent.com/assets/21324210/19501017/18e935e0-95dd-11e6-929a-edf7885bbfa2.png)  
+届いているオーダーがある場合、一覧に表示されます。  
+![78_](https://user-images.githubusercontent.com/21324210/26867977-3de3bfb6-4ba2-11e7-8dbc-309062fbcecf.jpg)  
  <br> 
 
 ### 20. オーダーを承認する場合、オーダー一覧から対象オーダーをタップして右上のボタンで［承認］します
+※オーダーの承認の操作の詳細については[こちら](#sec2-approve)をご参照ください。  
+
 オーダー一覧から承認したいオーダーを選択します。  
-![20-ss20170217-154029_](https://cloud.githubusercontent.com/assets/21324210/23055799/2566faca-f52b-11e6-9df6-f7f288b491cf.png)  
+![79_](https://user-images.githubusercontent.com/21324210/26867981-419fc938-4ba2-11e7-94b8-daca0172c4bd.jpg)  
  <br> 
 
 選択したオーダーの詳細が開きます。  
 右上の［OFF］のボタンをタップして［ON］にすると、オーダーが「承認」になります。  
-![20-ss20170217-154046_](https://cloud.githubusercontent.com/assets/21324210/23055801/28bac67a-f52b-11e6-9bea-66cf5b8f6e20.png)
-![20-ss20170217-154054_](https://cloud.githubusercontent.com/assets/21324210/23055804/2b964a18-f52b-11e6-9e5d-2139e076f17a.png)  
+![80_](https://user-images.githubusercontent.com/21324210/26867985-457c963a-4ba2-11e7-8a25-0ddae69ffc97.jpg)  
  <br> 
 
+
 オーダー一覧に戻ると、「承認」に変わっています。  
-![20-ss20170217-154113_](https://cloud.githubusercontent.com/assets/21324210/23055809/2ec3c698-f52b-11e6-97ea-1da83cd25af1.png)  
+![81_](https://user-images.githubusercontent.com/21324210/26867990-4a697226-4ba2-11e7-862d-ecd320944986.jpg)  
  <br> 
 
 ※オーダーを自動承認したい場合は、アプリの「[設定](#sec3)」内、「[オーダー自動承認](#sec3-auto-confirm)」ページにて設定を変更してください。  
  <br> 
 
 ### 21. オーダーを停止する場合、オーダー一覧から対象オーダーをタップして右上のボタンで［停止］します
+※オーダーの停止の操作の詳細については[こちら](#sec2-stop)をご参照ください。  
+
 オーダー一覧から停止したいオーダーを選択します。  
-![21-ss20170217-164235_](https://cloud.githubusercontent.com/assets/21324210/23058034/4c4b0022-f536-11e6-8099-a410699653f4.png)  
+![82_](https://user-images.githubusercontent.com/21324210/26867995-4e550ad0-4ba2-11e7-9745-f8f35e996a8f.jpg)  
  <br> 
 
 選択したオーダーの詳細が開きます。  
 右上の［ON］のボタンをタップして［OFF］にすると、オーダーが「停止」になります。  
-![21-ss20170217-164314_](https://cloud.githubusercontent.com/assets/21324210/23058037/50461306-f536-11e6-8650-5e9ac6be8566.png)
-![21-ss20170217-164320_](https://cloud.githubusercontent.com/assets/21324210/23058041/52d04326-f536-11e6-97be-0ede96d19f64.png)
+![83_](https://user-images.githubusercontent.com/21324210/26867998-51c8402e-4ba2-11e7-8f9b-a64d4d76ee8b.jpg)  
  <br> 
 
 オーダー一覧に戻ると、「停止」に変わっています。  
+![84_](https://user-images.githubusercontent.com/21324210/26868002-569d414e-4ba2-11e7-892d-0419d16da3fa.jpg)  
  <br> 
 
 
