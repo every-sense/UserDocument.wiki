@@ -44,16 +44,9 @@ ________
 ## インストールからアカウント作成、オーダー一覧表示まで
 
 ### <a name="sec1-install">1. Playストアからアプリをインストール
-Playストアから「everysense」を検索し、「ESPost」を選択します。
+Playストアから「everysense」を検索し、「ESPost2」を選択します。  
 ［インストール］をタップします。  
-（インストール用QRコードは[こちら](#QR-Android)）  
 　![1-ss20161005-155727_install](https://cloud.githubusercontent.com/assets/21324210/23053050/b2dfeee6-f519-11e6-90a1-1584fa162363.png)  
- <br> 
-
-#### <a name="QR-Android">＊ESPostダウンロードQRコード  
-![p000_qr_googleplay_post](https://cloud.githubusercontent.com/assets/21324210/25935448/38d374f2-365e-11e7-87d8-d26fbb3c2f9d.jpg)  
- <br> 
- <br> 
  <br> 
 
 ### 2. Androidのアクセス一覧がポップアップ表示されます
@@ -73,7 +66,7 @@ Playストアから「everysense」を検索し、「ESPost」を選択します
 
 ### 5. アプリの利用許諾書が表示されます
  内容をよく読み、よければ同意します。  
-同意する場合は［同意する］をタップします。  
+［同意する］をタップします。  
 ![63_](https://user-images.githubusercontent.com/21324210/26918216-f66e32b8-4c6b-11e7-9c08-b89f3f5e5257.jpg)  
  <br> 
 
