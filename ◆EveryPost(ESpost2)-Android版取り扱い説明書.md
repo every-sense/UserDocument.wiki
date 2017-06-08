@@ -73,7 +73,8 @@ Playストアから「everysense」を検索し、「ESPost」を選択します
 
 ### 5. アプリの利用許諾書が表示されます
  内容をよく読み、よければ同意します。  
-![5-ss20161005-155816_ 1](https://cloud.githubusercontent.com/assets/21324210/23053063/c256ca20-f519-11e6-8b47-6966ad1b6bef.png)  
+同意する場合は［同意する］をタップします。  
+![63_](https://user-images.githubusercontent.com/21324210/26918216-f66e32b8-4c6b-11e7-9c08-b89f3f5e5257.jpg)  
  <br> 
 
 ### <a name="sec1-boot">6. アプリが起動します
