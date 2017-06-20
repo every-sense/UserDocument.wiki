@@ -44,9 +44,9 @@ ________
 ## インストールからアカウント作成、オーダー一覧表示まで
 
 ### <a name="sec1-install">1. Playストアからアプリをインストール
-Playストアから「everysense」を検索し、「ESPost2」を選択します。  
+Playストアから「everysense」を検索し、「**ESPost2**」を選択します。  
 ［インストール］をタップします。  
-　![1-ss20161005-155727_install](https://cloud.githubusercontent.com/assets/21324210/23053050/b2dfeee6-f519-11e6-90a1-1584fa162363.png)  
+![59_](https://user-images.githubusercontent.com/21324210/27320348-cb38606e-55d0-11e7-8605-0905e81fc3b4.jpg)  
  <br> 
 
 ### 2. Androidのアクセス一覧がポップアップ表示されます
@@ -56,18 +56,18 @@ Playストアから「everysense」を検索し、「ESPost2」を選択しま�
  <br> 
 
 ### 3. インストール中です
-![3-ss20161005-155751_installing](https://cloud.githubusercontent.com/assets/21324210/23053057/b9de3c16-f519-11e6-9783-0f0e2d9c95e9.png)  
+![61_ 3](https://user-images.githubusercontent.com/21324210/27320351-cf7fdeae-55d0-11e7-8f54-50ff5f5f5c8c.jpg)  
  <br> 
 
 ### <a name="sec1-finish">4. インストールが完了しました
 ［開く］をタップします。  
-![4-ss20161005-155802_installed](https://cloud.githubusercontent.com/assets/21324210/23053061/bce399e2-f519-11e6-84bc-26cff48deea5.png)  
+![62_](https://user-images.githubusercontent.com/21324210/27320357-d4c7dc22-55d0-11e7-9d48-4bcc862e9f49.jpg)  
  <br> 
 
 ### 5. アプリの利用許諾書が表示されます
  内容をよく読み、よければ同意します。  
 ［同意する］をタップします。  
-![63_](https://user-images.githubusercontent.com/21324210/26918216-f66e32b8-4c6b-11e7-9c08-b89f3f5e5257.jpg)  
+![63_](https://user-images.githubusercontent.com/21324210/27320362-df4ee6b8-55d0-11e7-848c-a556b6973f48.jpg)  
  <br> 
 
 ### <a name="sec1-boot">6. アプリが起動します
