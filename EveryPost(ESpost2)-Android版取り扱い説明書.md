@@ -47,7 +47,16 @@ ________
 ### <a name="sec1-install">1. Playストアからアプリをインストール
 Playストアから「everysense」を検索し、「**ESPost2**」を選択します。  
 ［インストール］をタップします。  
+（インストール用QRコードは[こちら](#sec1-QRcode)）  
 ![59_](https://user-images.githubusercontent.com/21324210/27320348-cb38606e-55d0-11e7-8605-0905e81fc3b4.jpg)  
+ <br> 
+ <br> 
+ <br> 
+
+<a name="sec1-QRcode"> **＊ESPost2ダウンロードQRコード**
+ <br> 
+ <br> 
+ <br> 
  <br> 
 
 ### 2. Androidのアクセス一覧がポップアップ表示されます
