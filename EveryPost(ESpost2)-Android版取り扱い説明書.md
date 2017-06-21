@@ -53,7 +53,7 @@ Playストアから「everysense」を検索し、「**ESPost2**」を選択し�
  <br> 
  <br> 
 
-#### <a name="QR-Android">＊ESPostダウンロードQRコード  
+#### <a name="QR-Android">＊ESPost2ダウンロードQRコード  
 ![qr_google_post2](https://user-images.githubusercontent.com/21324210/27362072-9bc00468-5666-11e7-9433-ad67cff50e71.jpg)  
  <br> 
  <br> 
