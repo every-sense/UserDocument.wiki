@@ -148,7 +148,7 @@ Playストアから「everysense」を検索し、「**ESPost2**」を選択し�
 ### <a name="sec1-device-select">※デバイス登録画面が表示されたとき
 ESPostからESPost2にアプリを入れ替えたとき、デバイス選択画面が表示されます。  
 以前のデバイス情報を引き継ぎたい場合は、表示されたデバイス情報を選択します。  
-![85_](https://user-images.githubusercontent.com/21324210/27322291-8f13ea10-55d8-11e7-8ed7-72397cfbd03f.jpg)  
+![85_](https://user-images.githubusercontent.com/21324210/27526490-56275f54-5a81-11e7-803c-2b3ac934fcdb.jpg)  
 Androidの買い替え等、デバイスが変わった場合は、画面上部に表示されたデバイス情報を選択せず［新しいデバイスを登録します］を選択します。  
 ※以前のデバイスで承認したオーダーは引き継がれなくなります。  
 
