@@ -34,8 +34,8 @@ EveryPostを開き、オーダー一覧を開きます。
  <br> 
 
 ※「EveryPost取扱説明書」も併せて一度ご一読ください。  
-　「[iPhone版の使い方]」()  
-　「[Android版の使い方]」()  
+　「[iPhone版の使い方](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+　「[Android版の使い方](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
  <br> 
 
