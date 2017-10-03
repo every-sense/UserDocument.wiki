@@ -103,7 +103,11 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 ※オーダー発行者（レストランオーナー）が、審査によりお客様を採用していない場合、「稼働」にはなっていても「不使用」の場合は、ポイント取得していただけません。  
 
 （例）iPhoneの場合  
+![faq-02_1_iphone1_85](https://user-images.githubusercontent.com/21324210/31106793-f976d604-a828-11e7-9bdb-9d6ebeddb68e.jpg)  
+　「未承認」と表示されています。まだお客様自身での承認が行われていないオーダーです。    
+ <br> 
 
+![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31106797-fdbe988c-a828-11e7-9dd1-d54727312f44.jpg)  
 　　未承認のオーダー　　　　　　　　承認後のオーダー  
 
  <br> 
