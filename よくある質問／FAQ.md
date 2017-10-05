@@ -109,14 +109,14 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 　「未承認」と表示されています。まだお客様自身での承認が行われていないオーダーです。    
  <br> 
 
-![faq-02_1_iphone2_85 x](https://user-images.githubusercontent.com/21324210/31107066-d15d96f6-a82a-11e7-9ec8-32003f9e0c98.jpg)  
-　　未承認のオーダー　　　　　　　　承認後のオーダー  
+![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31208626-3cee0a08-a9c1-11e7-8ecc-68bc76e060fe.jpg)  
+　　未承認のオーダー　　　　　　　　　　承認後のオーダー  
 
  <br> 
 
 （例）Androidの場合  
 
-　　未承認のオーダー　　　　　　　　承認後のオーダー  
+　　未承認のオーダー　　　　　　　　　　承認後のオーダー  
 
 
  <br> 
