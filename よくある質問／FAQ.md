@@ -28,7 +28,7 @@ EveryPostを開き、オーダー一覧を開きます。
 
 ［未承認状態の表示］  
 ![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31063938-7ce575a2-a772-11e7-8229-195026db5086.jpg)  
-　　　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）
+　　　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）  
 上記のような表示の場合は、ご自身でオーダーを承認していない状態です。  
 
  <br> 
