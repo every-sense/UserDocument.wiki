@@ -22,8 +22,8 @@ ________
 ### 1. 届いたオーダーを承認しているでしょうか
 EveryPostを開き、オーダー一覧を開きます。  
 届いているオーダーが「未承認」と表示されている場合、まだご自身でのオーダー承認が行われていません。  
-![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208413-9b55abfc-a9bf-11e7-9dc6-51ad3c3993b9.jpg)  
-　　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）  
+![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208479-3152fd94-a9c0-11e7-965c-dcea91690854.jpg)  
+　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）  
  <br> 
 
 オーダーの詳細画面で「承認」に切り替えてください。  
@@ -32,8 +32,6 @@ EveryPostを開き、オーダー一覧を開きます。
 
 （例）iPhoneの場合  
 ![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31207270-3cb7ff02-a9b8-11e7-9754-0ca26fd15e40.jpg)  
-
- <br> 
 
 ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
