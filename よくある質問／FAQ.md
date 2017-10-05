@@ -27,9 +27,20 @@ EveryPostを開き、オーダー一覧を開きます。
  <br> 
 
 ［未承認状態の表示］  
-以下のような表示の場合は、ご自身でオーダーを承認していない状態です。  
 ![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31063938-7ce575a2-a772-11e7-8229-195026db5086.jpg)  
 　　　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）
+上記のような表示の場合は、ご自身でオーダーを承認していない状態です。  
+
+ <br> 
+
+「未承認」のオーダーをタップして、オーダーの詳細画面を開き、ボタンを操作して「承認」します。  
+［iPhoneの場合］  
+![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31207270-3cb7ff02-a9b8-11e7-9754-0ca26fd15e40.jpg)  
+
+ <br> 
+
+［Androidの場合］  
+![faq-02_2_android2_85](https://user-images.githubusercontent.com/21324210/31207644-80981872-a9ba-11e7-8aba-20c33c42eaee.jpg)  
 
  <br> 
 
