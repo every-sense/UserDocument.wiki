@@ -31,7 +31,7 @@ EveryPostを開き、オーダー一覧を開きます。
  <br> 
 
 （例）iPhoneの場合  
-![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31207270-3cb7ff02-a9b8-11e7-9754-0ca26fd15e40.jpg)  
+![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31208626-3cee0a08-a9c1-11e7-8ecc-68bc76e060fe.jpg)  
 
 ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
