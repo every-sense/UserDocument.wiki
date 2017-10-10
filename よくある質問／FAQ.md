@@ -166,7 +166,7 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
