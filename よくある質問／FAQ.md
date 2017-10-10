@@ -136,6 +136,12 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
+※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+
+ <br> 
+
 
 ### 3. 対象オーダーの稼働状態／稼働状況はEveryPostから確認できます
 オーダー一覧から、確認したいオーダーを選択（タップ）すると詳細画面を開きます。画面をスクロールすると、現在までに送信されたデータがグラフで表示されています。  
@@ -157,6 +163,12 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 　　ESPost2のバーガーメニューから「稼働状態」を開きます。稼働中のオーダーが表示されています。  
 
 稼働中のオーダーが複数ある場合は、横にスワイプして他の稼働中オーダーを参照できます。  
+
+ <br> 
+
+※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
  <br> 
  <br> 
@@ -186,6 +198,12 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 採択されたかどうかはオーダーの詳細画面の右上、「稼働」などの状態の下に「使用」となっていれば採択されたということになります。「不使用」である場合は現在の段階では採択されていないということですが、採択されるチャンスはオーダーの稼働期間（データの取得期間）が終了するまで続きます。  
 
  <br> 
+
+#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+
+ <br> 
  <br> 
  <br> 
  <br> 
@@ -206,6 +224,12 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 　3. 画面を戻ると、設定が保存されます。  
 
 　※Androidの場合、マナーモード設定中はそちらの設定が優先となります。  
+
+ <br> 
+
+#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
+　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
  <br> 
  <br> 
