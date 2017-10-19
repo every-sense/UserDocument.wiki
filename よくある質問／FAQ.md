@@ -25,11 +25,10 @@ EveryPostを開き、オーダー一覧を開きます。
  <br> 
 
 　（iPhoneの場合）　　　　　　　　　　　　　（Androidの場合）  
-![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31752117-427698b0-b4c4-11e7-91b4-6d0c2c159c43.jpg)  
- <br> 
-
+![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31752185-acb18e38-b4c4-11e7-9490-43e3341a157a.jpg)  
 オーダーの詳細画面で「承認」に切り替えてください。  
 「未承認」のオーダーをタップして、オーダーの詳細画面を開き、ボタンを操作して「承認」します。  
+
  <br> 
 
  **（例）iPhoneの場合**  
