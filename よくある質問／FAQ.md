@@ -24,9 +24,8 @@ EveryPostを開き、オーダー一覧を開きます。
 届いているオーダーが「未承認」と表示されている場合、まだご自身でのオーダー承認が行われていません。  
  <br> 
 
-　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）  
-![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208479-3152fd94-a9c0-11e7-965c-dcea91690854.jpg)  
-
+　（iPhoneの場合）　　　　　　　　　　　　　（Androidの場合）  
+![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31752117-427698b0-b4c4-11e7-91b4-6d0c2c159c43.jpg)  
  <br> 
 
 オーダーの詳細画面で「承認」に切り替えてください。  
