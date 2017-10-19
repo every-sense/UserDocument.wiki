@@ -19,7 +19,7 @@ ________
 
 # <a name="FAQ-01">■グラフが変化しません
 
-### 1. 届いたオーダーを承認しているでしょうか
+## 1. 届いたオーダーを承認しているでしょうか
 EveryPostを開き、オーダー一覧を開きます。  
 届いているオーダーが「未承認」と表示されている場合、まだご自身でのオーダー承認が行われていません。  
 ![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208479-3152fd94-a9c0-11e7-965c-dcea91690854.jpg)  
@@ -30,16 +30,16 @@ EveryPostを開き、オーダー一覧を開きます。
 「未承認」のオーダーをタップして、オーダーの詳細画面を開き、ボタンを操作して「承認」します。  
  <br> 
 
-（例）iPhoneの場合  
+ **（例）iPhoneの場合**  
 ![faq-02_1_iphone2_85](https://user-images.githubusercontent.com/21324210/31208626-3cee0a08-a9c1-11e7-8ecc-68bc76e060fe.jpg)  
 
-※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+ **※「EveryPost取り扱い説明書」も併せて一度ご一読ください。**  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
  <br> 
 
-### 2. 届いたオーダーに条件がある場合があります
+## 2. 届いたオーダーに条件がある場合があります
 オーダーに条件がある場合、その条件を満たした状態になっているか、ご確認ください。  
 オーダーの条件を満たしていない場合、[レストランオーナー](#RO)側から、そのオーダーを採用（採択）されない可能性があります。  
 オーダーの条件がある場合は届いているオーダーの中に記載されていることがありますので、オーダー詳細内の記述をご確認いただき、条件を満たしている（満たすことができる）かお確かめください。  
@@ -47,24 +47,25 @@ EveryPostを開き、オーダー一覧を開きます。
 
  <br> 
 
-### 3. EveryPostがバックグラウンドで稼働している必要があります
+## 3. EveryPostがバックグラウンドで稼働している必要があります
 マルチタスク画面を表示させ、EveryPostが起動しているかご確認ください。  
 
-##### 【iPhoneの場合】
+### 【iPhoneの場合】
 　　ホームボタンをダブルタップして、マルチタスク画面を表示させ、  
 　　EveryPostが起動しているかご確認ください。  
  <br> 
 
-##### 【Androidの場合】
+### 【Androidの場合】
 　　お使いの機種の操作により、マルチタスク画面を表示させ、  
 　　EveryPost2が起動しているか、ご確認ください。  
 
  <br> 
 
-### 4. ポイント提供がないオーダーの場合は達成率グラフの表示はありません
+## 4. ポイント提供がないオーダーの場合は達成率グラフの表示はありません
 [レストランオーナー](#RO)が発行するオーダーは、ポイント提供があるものと、ポイント提供がないものがあります。ポイント提供の有無は[レストランオーナー](#RO)が選択します。ポイント提供がないオーダーの場合、「達成率グラフ」の表示はありません。オーダー詳細画面の下方にあります「稼働状況」を示す棒グラフのみになります。  
+ <br> 
 
-（例）iPhoneの場合  
+ **（例）iPhoneの場合**  
 ![faq-01_4_85](https://user-images.githubusercontent.com/21324210/31005814-43677828-a535-11e7-941d-69865f85b017.jpg)  
 
 　　ポイント提供があるオーダー　　　　　　　　ポイント提供がないオーダー  
@@ -86,16 +87,16 @@ EveryPostを開き、オーダー一覧を開きます。
 
 # <a name="FAQ-02">■稼働しているかどうか知りたい
 
-### 1. EveryPostがバックグラウンドで稼働していれば、EveryPostは稼働しています
+## 1. EveryPostがバックグラウンドで稼働していれば、EveryPostは稼働しています
 EveryPostが稼働していないと、センサー情報を送れません。バックグラウンドで稼働させた状態でお願いいたします。  
 バックグラウンドで稼働しているかどうかの確認方法は以下のとおりです。  
 
-##### 【iPhoneの場合】
+### 【iPhoneの場合】
 　　ホームボタンをダブルタップして、マルチタスク画面を表示させ、  
 　　EveryPostが起動しているかご確認ください。  
  <br> 
 
-##### 【Androidの場合】
+### 【Androidの場合】
 　　お使いの機種の操作により、マルチタスク画面を表示させ、  
 　　EveryPost2が起動しているか、ご確認ください。  
 
@@ -105,14 +106,14 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-### 2. 対象のオーダーが「稼働」となっているでしょうか
+## 2. 対象のオーダーが「稼働」となっているでしょうか
 お客様自身でオーダーを承認されていれば、「稼働」と表示されています。これはお客様（[ファームオーナー](#FO)）がこのオーダーを承認したことを表しています。  
 届いているオーダーが「未承認」と表示されている場合、まだご自身でのオーダー承認が行われていません。  
 「未承認」のオーダーをタップし、詳細画面で「承認」に切り替えてください。  
 ※[レストランオーナー](#RO)が、審査によりお客様を採用していない場合、「稼働」にはなっていても「不使用」の場合は、ポイント取得していただけません。  
  <br> 
 
-##### 【iPhoneの場合】
+### 【iPhoneの場合】
 　「未承認」と表示されています。まだお客様自身での承認が行われていないオーダーです。  
 ![faq-01_2_iphone1_85](https://user-images.githubusercontent.com/21324210/31212146-9884f7a6-a9d9-11e7-825f-4d4ffdca0676.jpg)  
  <br> 
@@ -124,7 +125,7 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-##### 【Androidの場合】
+### 【Androidの場合】
 　「未承認」と表示されています。まだお客様自身での承認が行われていないオーダーです。  
 ![faq-02_2_android1_85](https://user-images.githubusercontent.com/21324210/31212184-e4b696e8-a9d9-11e7-8929-814ec3a9a43a.jpg)  
  <br> 
@@ -136,14 +137,14 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+ **※「EveryPost取り扱い説明書」も併せて一度ご一読ください。**  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
  <br> 
 
 
-### 3. 対象オーダーの稼働状態／稼働状況はEveryPostから確認できます
+## 3. 対象オーダーの稼働状態／稼働状況はEveryPostから確認できます
 オーダー一覧から、確認したいオーダーを選択（タップ）すると詳細画面を開きます。画面をスクロールすると、現在までに送信されたデータがグラフで表示されています。  
 ![faq-02_3a_85](https://user-images.githubusercontent.com/21324210/31259676-89dcd674-aa83-11e7-9e02-e05df80d25f5.jpg)  
 
@@ -151,7 +152,7 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
 また、EveryPost内の「稼働状態」画面からも参照できます。  
 
-##### 【iPhoneの場合】
+### 【iPhoneの場合】
 　　EveryPostのメニューから「稼働状態」を開きます。稼働中のオーダーが表示されています。  
 ![faq-02_3b_85](https://user-images.githubusercontent.com/21324210/31259677-8cd5219c-aa83-11e7-9671-9fc177063001.jpg)  
 
@@ -159,14 +160,14 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-##### 【Androidの場合】
+### 【Androidの場合】
 　　ESPost2のバーガーメニューから「稼働状態」を開きます。稼働中のオーダーが表示されています。  
 
 稼働中のオーダーが複数ある場合は、横にスワイプして他の稼働中オーダーを参照できます。  
 
  <br> 
 
-#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+ **※「EveryPost取り扱い説明書」も併せて一度ご一読ください。**  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
@@ -200,7 +201,7 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+ **※「EveryPost取り扱い説明書」も併せて一度ご一読ください。**  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
@@ -213,12 +214,12 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 # <a name="FAQ-04">■音声ガイダンスをオフ／オンにする方法
 エブリセンスジャパンでは、センサー情報を収集するにあたり、センサー情報を収集していることを[ファームオーナー](#FO)にお報せするために、音声ガイダンスはデフォルトでONの設定にしております。（無断でセンサーデータ収集しているわけではないことをお伝えするため音声ガイダンスのデフォルト設定はONにしています。）  
 
-#### 【iPhoneの場合】
+### 【iPhoneの場合】
 　1. EveryPostを開き、下段の「設定」をタップします。  
 　2. 一番下にスクロールすると、「音声ガイダンス」という項目がありますので、こちらをタップします。  
 　3. 設定画面内のスイッチを「OFF」に変更し、左上の「＜」をタップして戻ると設定が保存されます。  
 
-#### 【Androidの場合】
+### 【Androidの場合】
 　1. EveryPostを開き、左上のバーガーメニューを開き、「設定」をタップします。  
 　2. 開いた画面内の「データを送るときにセンサーメッセージを出します」チェックボックスをオフにします。  
 　3. 画面を戻ると、設定が保存されます。  
@@ -227,7 +228,7 @@ EveryPostが稼働していないと、センサー情報を送れません。�
 
  <br> 
 
-#### ※「EveryPost取り扱い説明書」も併せて一度ご一読ください。  
+ **※「EveryPost取り扱い説明書」も併せて一度ご一読ください。**  
 　「[iPhone版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost)iPhone%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 　「[Android版EveryPost取り扱い説明書](https://github.com/every-sense/UserDocument/wiki/EveryPost(ESpost2)-Android%E7%89%88%E5%8F%96%E3%82%8A%E6%89%B1%E3%81%84%E8%AA%AC%E6%98%8E%E6%9B%B8)」  
 
