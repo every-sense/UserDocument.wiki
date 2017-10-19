@@ -22,8 +22,11 @@ ________
 ## 1. 届いたオーダーを承認しているでしょうか
 EveryPostを開き、オーダー一覧を開きます。  
 届いているオーダーが「未承認」と表示されている場合、まだご自身でのオーダー承認が行われていません。  
-![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208479-3152fd94-a9c0-11e7-965c-dcea91690854.jpg)  
+ <br> 
+
 　（iPhoneの場合）　　　　　　　　　　　（Androidの場合）  
+![faq-01_1_85](https://user-images.githubusercontent.com/21324210/31208479-3152fd94-a9c0-11e7-965c-dcea91690854.jpg)  
+
  <br> 
 
 オーダーの詳細画面で「承認」に切り替えてください。  
