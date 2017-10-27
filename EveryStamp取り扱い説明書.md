@@ -1,4 +1,4 @@
-［目次］
+<a name="top">［目次］
 * [EveryStampとは](#stamp)
 * [EveryStampの設定](#sec1)
     * [各部の名称(Full Packの例)](#sec1-1)
@@ -35,7 +35,13 @@ EveryStampはコンパクトな手のひらサイズで軽量に作られてい�
 ・Full packで９種類  
 の環境センサーが搭載されています。  
  <br> 
+
+[▲上に戻る](#top)  
+
+ <br> 
+
 __________
+
 # <a name="sec1">EveryStampの設定  
 
 ## <a name="sec1-1">1-1.各部の名称（Full Packの例）  
@@ -87,6 +93,10 @@ EverySenseサーバやEveryStamp Monitor(※2)で表示されるデータはデ�
 (※2) iPhoneまたはAndroid用のアプリ(APP Store　または　Google Playからダウンロード可能)  
 ![04_p04](https://cloud.githubusercontent.com/assets/21324210/22918451/c8498952-f2cd-11e6-8279-6f95ae21d24e.jpg)  
  <br> 
+
+[▲上に戻る](#top)  
+
+ <br> 
  <br> 
 
 ## <a name="sec2">2. 事前準備  
@@ -99,6 +109,10 @@ EverySenseサーバのURL　https://service.every-sense.com/
 
 ![05_p05](https://cloud.githubusercontent.com/assets/21324210/22918459/cdada1da-f2cd-11e6-8bc2-ae3efe044f14.jpg)  
 ユーザー登録方法の詳細は[こちら](https://github.com/every-sense/UserDocument/wiki/%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E6%96%B0%E8%A6%8F%E7%99%BB%E9%8C%B2%E3%82%AC%E3%82%A4%E3%83%89)をご参照ください。  
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
 
 
@@ -193,6 +207,10 @@ LED1がいったん消灯してから、しばらく点灯して消灯します�
  <br> 
 
  <font color="Red">(注2)**LED1が点灯する前にホームボタンを押すと工場出荷状態になります。**</font>  
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
 
@@ -298,4 +316,8 @@ EverySenseサーバのファームオーナーで、デバイス追加したEver
 (取り付けられている全てのセンサーで設定する必要があります)  
 ![19_p19everysense _a](https://cloud.githubusercontent.com/assets/21324210/22921010/42daf9dc-f2db-11e6-8513-af1ff9cae1df.jpg)  
 ![19_p19everysense _b](https://cloud.githubusercontent.com/assets/21324210/22918573/39487014-f2ce-11e6-91fc-f7baaeacc95f.jpg)  
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
