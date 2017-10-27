@@ -1,4 +1,4 @@
-［目次］  
+<a name="top">［目次］  
 * インストールからアカウント新規作成、オーダー一覧表示まで
     * [アプリをインストール](#sec1-1)
     * [アプリを開く](#sec1-3)
@@ -151,6 +151,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 
 ### <a name="sec1-19">19. オーダー一覧が開きました
 　![img_0224_アプリ起動](https://cloud.githubusercontent.com/assets/21324210/19464805/1b085980-953a-11e6-92dc-6bbd324f76e0.png)  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
 
@@ -399,8 +404,13 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 レストランオーナー側からシェアードシークレット欄を参照したときの画面です。  
 ![p42_ 5_100](https://cloud.githubusercontent.com/assets/21324210/25570376/a0b48b1c-2e5f-11e7-89f8-30600b50c9e5.jpg)  
 レストランオーナーからはこのように見えます。  
+
  <br> 
 
+[▲上に戻る](#top)  
+
+ <br> 
+ <br>
 
 
 - - - - - - 
@@ -608,9 +618,14 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ![p74_ - 6_80](https://cloud.githubusercontent.com/assets/21324210/25794340/617b862e-340b-11e7-975c-2994e8b071ed.jpg)  
 プルダウンメニューからセンサーを選択し、［完了］をタップ後、［追加］ボタンをタップして、センサーが追加されます。  
 最後に［更新］ボタンをタップして、ファーム情報を更新します。  
- <br> 
+
  <br> 
 
+[▲上に戻る](#top)  
+
+ <br> 
+ <br> 
+ <br>
 
 
 - - - - - - 
@@ -634,6 +649,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 複数の稼働中のオーダーがあるので、横にスワイプします。  
 ![p78_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25832680/f54001b4-34a6-11e7-9098-5c27d94659ed.jpg)  
 他の稼働中のオーダーが表示されました。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -692,6 +712,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 ※PointExchangeIDをご自身で事前にご用意ください。  
 ※ PointExchangeIDを間違って入力した場合、そのIDが存在したときはその口座にポイントが移行されます。十分ご注意ください。  
 ※移行申請後のキャンセルはできません。ご注意ください。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -709,6 +734,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 バージョンが表示されます。  
 ![p89_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881414/c79cd404-3577-11e7-9001-f79417fc0793.jpg)  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -725,6 +755,11 @@ AppStoreから「everysense」を検索し、「ESPost」を選択します。
 EverySenseのWebサイトが開きます。  
 ![p91_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881421/cd99220e-3577-11e7-8966-9ca36817e50d.jpg)  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -741,6 +776,11 @@ EverySenseのWebサイトが開きます。
 利用規約ページが開きます。  
 ![p93_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881426/d7a907e6-3577-11e7-8d7d-0fe9f8475388.jpg)  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -758,6 +798,11 @@ EverySenseのWebサイトが開きます。
 プライバシーポリシーページが開きます。  
 ![p95_ 2_80](https://cloud.githubusercontent.com/assets/21324210/25881436/e46ad8f6-3577-11e7-919e-7703785f29a3.jpg)  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -784,6 +829,11 @@ EverySenseのWebサイトが開きます。
 ![p99_ 4_80](https://cloud.githubusercontent.com/assets/21324210/25883841/c26a7750-3588-11e7-8d7a-1eda12673e46.jpg)  
 メニューから該当するものを選択し、プルダウンメニュー画面右上の「完了」をタップしたら、選択完了です。  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -802,6 +852,11 @@ EverySenseのWebサイトが開きます。
 FAQページが開きます。  
 ![p101_faq2_80](https://cloud.githubusercontent.com/assets/21324210/25883846/ca19b52e-3588-11e7-96fe-c0d897bcbf9e.jpg)  
 左上の「＜」をタップすると、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
@@ -835,6 +890,11 @@ FAQページが開きます。
 スイッチを操作して、「OFF」にしました。  
 ![p104_ 3_80](https://cloud.githubusercontent.com/assets/21324210/25883852/d72de6cc-3588-11e7-8310-25a747e306b1.jpg)  
 左上の「＜」をタップするとき設定が保存され、設定画面に戻ります。  
+
+ <br> 
+
+[▲上に戻る](#top)  
+
  <br> 
  <br> 
  <br> 
